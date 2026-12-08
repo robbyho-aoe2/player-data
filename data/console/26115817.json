@@ -6,7 +6,7 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 18,
-        "pulledDate": "2026-12-06",
+        "pulledDate": "2026-12-08",
         "latestRating": 1439,
         "peakRating": 1447
       },
@@ -322,7 +322,7 @@
     "Team Console": {
       "meta": {
         "totalGames": 146,
-        "pulledDate": "2026-12-06",
+        "pulledDate": "2026-12-08",
         "latestRating": 1319,
         "peakRating": 1325
       },
@@ -4215,10 +4215,27 @@
     },
     "1v1 PC": {
       "meta": {
-        "totalGames": 5,
-        "pulledDate": "2026-12-06"
+        "totalGames": 6,
+        "pulledDate": "2026-12-08"
       },
       "matches": [
+        {
+          "matchId": 525929718,
+          "civ": "Spanish",
+          "map": "Arena",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-06",
+          "startedAt": "2026-12-06T11:58:25.000Z",
+          "dur": 1989,
+          "opponents": [
+            {
+              "profileId": 4141186,
+              "name": "McAllister_Mac_McAllister"
+            }
+          ],
+          "teammates": []
+        },
         {
           "matchId": 512853929,
           "civ": "Wei",
@@ -4308,10 +4325,53 @@
     },
     "Team PC": {
       "meta": {
-        "totalGames": 0,
-        "pulledDate": "2026-12-06"
+        "totalGames": 1,
+        "pulledDate": "2026-12-08"
       },
-      "matches": []
+      "matches": [
+        {
+          "matchId": 525935971,
+          "civ": "Franks",
+          "map": "Oasis",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-06",
+          "startedAt": "2026-12-06T12:36:25.000Z",
+          "dur": 1850,
+          "opponents": [
+            {
+              "profileId": 4967813,
+              "name": "ATLANT"
+            },
+            {
+              "profileId": 1990110,
+              "name": "mirro99"
+            },
+            {
+              "profileId": 9893094,
+              "name": "\u7b19\u7bab\u6960\u516e"
+            },
+            {
+              "profileId": 5045272,
+              "name": "torpedojens"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 22127924,
+              "name": "\u54c1\u54e5\u63cd\u8001\u5916"
+            },
+            {
+              "profileId": 15891488,
+              "name": "\u8fd9\u4e2a\u9a91\u5175\u6ca1\u6709\u9a6c"
+            },
+            {
+              "profileId": 15889316,
+              "name": "\u522b\u52a8\u4e0d\u52a8\u6295\u964d"
+            }
+          ]
+        }
+      ]
     }
   },
   "country": "in",
