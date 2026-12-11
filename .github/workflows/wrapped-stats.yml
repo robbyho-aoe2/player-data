@@ -1,0 +1,49 @@
+name: Wrapped Stats
+
+# Weekly: rebuild data/wrapped-2026.json (how 2026's games, hours, win rates and win streaks are spread across all tracked players),
+# which the 2026 Wrapped on aoe2autoscout.com uses for lines like "top 2% of tracked players". See build_wrapped_stats.py.
+# Reads the player files, writes and commits only that one file.
+
+on:
+  schedule:
+    - cron: "40 5 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: wrapped-stats
+  cancel-in-progress: false
+
+jobs:
+  wrapped:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Rebuild the Wrapped numbers
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python3 build_wrapped_stats.py
+          git add data/wrapped-2026.json
+          if git diff --staged --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -q -m "chore: wrapped stats $(date -u '+%Y-%m-%d')"
+          for attempt in 1 2 3; do
+            if git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
+            git fetch -q origin main
+            git rebase -q origin/main || { echo "rebase failed"; exit 1; }
+          done
+          echo "Gave up after 3 attempts; next week's run will try again."
