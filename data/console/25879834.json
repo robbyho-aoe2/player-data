@@ -6,7 +6,7 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 1,
-        "pulledDate": "2026-12-10"
+        "pulledDate": "2026-12-14"
       },
       "matches": [
         {
@@ -31,14 +31,14 @@
     "Team Console": {
       "meta": {
         "totalGames": 0,
-        "pulledDate": "2026-12-10"
+        "pulledDate": "2026-12-14"
       },
       "matches": []
     },
     "1v1 PC": {
       "meta": {
         "totalGames": 1,
-        "pulledDate": "2026-12-10"
+        "pulledDate": "2026-12-14"
       },
       "matches": [
         {
@@ -62,10 +62,63 @@
     },
     "Team PC": {
       "meta": {
-        "totalGames": 0,
-        "pulledDate": "2026-12-10"
+        "totalGames": 2,
+        "pulledDate": "2026-12-14"
       },
-      "matches": []
+      "matches": [
+        {
+          "matchId": 527728378,
+          "civ": "Sicilians",
+          "map": "Lombardia",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-14",
+          "startedAt": "2026-12-14T08:45:06.000Z",
+          "dur": 811,
+          "opponents": [
+            {
+              "profileId": 23979250,
+              "name": "janos.zachow"
+            },
+            {
+              "profileId": 23807455,
+              "name": "Delirio"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 25908965,
+              "name": "Frostyspecticle4"
+            }
+          ]
+        },
+        {
+          "matchId": 527194536,
+          "civ": "Berbers",
+          "map": "Michi",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-12",
+          "startedAt": "2026-12-12T04:41:46.000Z",
+          "dur": 1637,
+          "opponents": [
+            {
+              "profileId": 22839986,
+              "name": "TheMinnesotaMama"
+            },
+            {
+              "profileId": 22712616,
+              "name": "ToothFairyGhost"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 25908965,
+              "name": "Frostyspecticle4"
+            }
+          ]
+        }
+      ]
     }
   },
   "platform": "PSN"
