@@ -70,11 +70,13 @@ def main(roster_path, out_path, now=None):
                               "change": change, "rating": rows[-1]["rating"], "games": len(rows)})
         games.append({"person": shown, "discord": person["name"], "games": total})
         time.sleep(0.2)
-    # one line per person: their biggest move on any ladder
+    # one line per person per ladder: a player can appear again if a different ladder also makes the list.
+    # (A main and an alt on the same ladder count once, whichever moved more.)
     best = {}
     for m in moves:
         if m["change"] == 0: continue
-        if m["person"] not in best or abs(m["change"]) > abs(best[m["person"]]["change"]): best[m["person"]] = m
+        k = (m["person"], m["ladderId"])
+        if k not in best or abs(m["change"]) > abs(best[k]["change"]): best[k] = m
     movers = sorted(best.values(), key=lambda m: -abs(m["change"]))[:TOP_MOVERS]      # the 15 biggest swings...
     movers.sort(key=lambda m: -m["change"])                                           # ...listed from the biggest gain down to the biggest drop
     played = [g for g in sorted(games, key=lambda g: -g["games"]) if g["games"] > 0][:TOP_GAMES]
