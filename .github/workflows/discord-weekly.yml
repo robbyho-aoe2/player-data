@@ -19,7 +19,15 @@ jobs:
       contents: write
     steps:
       - name: Checkout repo
+        # The repo holds well over 100,000 player files and a full checkout takes the better part of an hour,
+        # so fetch only the two files this job reads.
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            discord_weekly.py
+            data/discord-roster.json
+          sparse-checkout-cone-mode: false
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -28,24 +36,13 @@ jobs:
         # Reads data/discord-roster.json (people + their known alt accounts) and writes data/discord-weekly.json:
         # the 15 biggest rating swings on any ladder and the 5 most-played members over the last 7 days.
         run: python3 discord_weekly.py data/discord-roster.json data/discord-weekly.json
-      - name: Commit and push
+      - name: Publish
+        # Uploaded through the contents API instead of git push: a commit from a sparse checkout must never touch the other files.
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/discord-weekly.json
-          if git diff --staged --quiet; then
-            echo "Nothing to commit"
-            exit 0
-          fi
-          git commit -m "chore: Discord weekly movers $(date -u '+%Y-%m-%d')"
-          for attempt in 1 2 3; do
-            if git push; then
-              echo "Pushed on attempt $attempt"
-              exit 0
-            fi
-            echo "::warning::push attempt $attempt failed, resyncing"
-            git pull --rebase
-            sleep $((5 * attempt))
-          done
-          echo "::error::could not push data/discord-weekly.json"
-          exit 1
+          path=data/discord-weekly.json
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/contents/$path" --jq .sha 2>/dev/null || true)
+          args=(-X PUT "repos/$GITHUB_REPOSITORY/contents/$path" -f message="chore: Discord weekly movers $(date -u +%F)" -f content="$(base64 -w0 $path)" -f branch=main)
+          if [ -n "$sha" ]; then args+=(-f sha="$sha"); fi
+          gh api "${args[@]}" --jq '.commit.sha'
