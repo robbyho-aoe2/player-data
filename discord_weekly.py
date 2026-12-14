@@ -1,4 +1,4 @@
-"""Weekly Discord roundup: the biggest rating movers and most-played members for the last 7 days.
+"""Weekly Discord roundup: the biggest rating swings (listed gains first, drops last) and most-played members for the last 7 days.
 
 Reads data/discord-roster.json (people, each with a main profile id plus known alts), pulls each account's
 rating history and matches from aoe2companion, and writes data/discord-weekly.json for the Cloudflare worker
@@ -10,7 +10,7 @@ HDR = {"User-Agent": "AoE2DataPipeline/1.0 (github.com/robbyho-aoe2)"}
 LADDER_LABEL = {"rm_1v1": "PC 1v1", "rm_team": "PC Team", "ew_1v1": "EW 1v1", "ew_team": "EW Team", "qp_rm_1v1": "Quick Play 1v1", "qp_rm_team": "Quick Play Team",
                 "dm_1v1": "DM 1v1", "dm_team": "DM Team", "rm_1v1_console": "Console 1v1", "rm_team_console": "Console Team",
                 "ew_1v1_console": "Console EW 1v1", "ew_team_console": "Console EW Team"}
-MIN_LADDER_GAMES = 2      # a ladder needs at least this many games in the window to count as a move
+MIN_LADDER_GAMES = 1      # a ladder needs at least this many games in the window to count as a move
 TOP_MOVERS, TOP_GAMES = 15, 5
 
 def get(path, tries=4):
@@ -43,6 +43,10 @@ def main(roster_path, out_path, now=None):
     moves, games = [], []
     for person in roster:
         total, accts = 0, {}
+        try:
+            shown = get(f"/profiles/{person['ids'][0]}?language=en").get("name") or person["name"]      # the main account's AoE2 name, not the Discord name
+        except Exception:
+            shown = person["name"]
         for idx, pid in enumerate(person["ids"]):
             try:
                 ms = fetch_matches(pid, since)
@@ -61,17 +65,18 @@ def main(roster_path, out_path, now=None):
                 if len(rows) < MIN_LADDER_GAMES: continue
                 rows.sort(key=lambda r: r["date"])
                 change = sum(r.get("ratingDiff") or 0 for r in rows)
-                moves.append({"person": person["name"], "profileId": pid, "account": name, "alt": idx > 0,
+                moves.append({"person": shown, "discord": person["name"], "profileId": pid, "account": name, "alt": idx > 0,
                               "ladder": LADDER_LABEL.get(lb.get("leaderboardId")) or lb.get("leaderboardName"), "ladderId": lb.get("leaderboardId"),
                               "change": change, "rating": rows[-1]["rating"], "games": len(rows)})
-        games.append({"person": person["name"], "games": total})
+        games.append({"person": shown, "discord": person["name"], "games": total})
         time.sleep(0.2)
     # one line per person: their biggest move on any ladder
     best = {}
     for m in moves:
         if m["change"] == 0: continue
         if m["person"] not in best or abs(m["change"]) > abs(best[m["person"]]["change"]): best[m["person"]] = m
-    movers = sorted(best.values(), key=lambda m: -abs(m["change"]))[:TOP_MOVERS]
+    movers = sorted(best.values(), key=lambda m: -abs(m["change"]))[:TOP_MOVERS]      # the 15 biggest swings...
+    movers.sort(key=lambda m: -m["change"])                                           # ...listed from the biggest gain down to the biggest drop
     played = [g for g in sorted(games, key=lambda g: -g["games"]) if g["games"] > 0][:TOP_GAMES]
     out = {"generatedAt": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "windowStart": since.strftime("%Y-%m-%d"), "windowEnd": now.strftime("%Y-%m-%d"),
            "people": len(roster), "movers": movers, "mostGames": played, "totalGames": sum(g["games"] for g in games)}
