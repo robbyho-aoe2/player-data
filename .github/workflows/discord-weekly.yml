@@ -1,0 +1,51 @@
+name: Discord Weekly Movers
+
+on:
+  schedule:
+    # Monday 11:00 UTC. The Cloudflare Worker posts the result at 13:00 UTC (8 AM ET) the same morning,
+    # and refuses to post numbers older than two days, so a missed run means a skipped post, never a stale one.
+    - cron: "0 11 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: discord-weekly
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build the weekly numbers
+        # Reads data/discord-roster.json (people + their known alt accounts) and writes data/discord-weekly.json:
+        # the 15 biggest rating swings on any ladder and the 5 most-played members over the last 7 days.
+        run: python3 discord_weekly.py data/discord-roster.json data/discord-weekly.json
+      - name: Commit and push
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/discord-weekly.json
+          if git diff --staged --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "chore: Discord weekly movers $(date -u '+%Y-%m-%d')"
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "Pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "::warning::push attempt $attempt failed, resyncing"
+            git pull --rebase
+            sleep $((5 * attempt))
+          done
+          echo "::error::could not push data/discord-weekly.json"
+          exit 1
