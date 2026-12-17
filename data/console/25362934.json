@@ -6,7 +6,7 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 1,
-        "pulledDate": "2026-12-14"
+        "pulledDate": "2026-12-17"
       },
       "matches": [
         {
@@ -31,18 +31,52 @@
     "Team Console": {
       "meta": {
         "totalGames": 0,
-        "pulledDate": "2026-12-14"
+        "pulledDate": "2026-12-17"
       },
       "matches": []
     },
     "1v1 PC": {
       "meta": {
-        "totalGames": 28,
-        "pulledDate": "2026-12-14",
-        "latestRating": 894,
+        "totalGames": 30,
+        "pulledDate": "2026-12-17",
+        "latestRating": 891,
         "peakRating": 894
       },
       "matches": [
+        {
+          "matchId": 528257156,
+          "civ": "Bulgarians",
+          "map": "Arabia",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-16",
+          "startedAt": "2026-12-16T22:47:16.000Z",
+          "dur": 1903,
+          "opponents": [
+            {
+              "profileId": 23320951,
+              "name": "vladablazic1"
+            }
+          ],
+          "teammates": []
+        },
+        {
+          "matchId": 528250455,
+          "civ": "Bulgarians",
+          "map": "Mediterranean",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-16",
+          "startedAt": "2026-12-16T22:07:38.000Z",
+          "dur": 1568,
+          "opponents": [
+            {
+              "profileId": 2081840,
+              "name": "Buddha Triton"
+            }
+          ],
+          "teammates": []
+        },
         {
           "matchId": 526733366,
           "civ": "Ethiopians",
@@ -523,12 +557,114 @@
     },
     "Team PC": {
       "meta": {
-        "totalGames": 75,
-        "pulledDate": "2026-12-14",
-        "latestRating": 878,
+        "totalGames": 78,
+        "pulledDate": "2026-12-17",
+        "latestRating": 894,
         "peakRating": 917
       },
       "matches": [
+        {
+          "matchId": 528066333,
+          "civ": "Ethiopians",
+          "map": "Nomad",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-15",
+          "startedAt": "2026-12-15T23:51:44.000Z",
+          "dur": 1357,
+          "opponents": [
+            {
+              "profileId": 26055329,
+              "name": "Shadowbroker"
+            },
+            {
+              "profileId": 9971398,
+              "name": "Bopp77"
+            },
+            {
+              "profileId": 25203602,
+              "name": "BetrayedSnail57"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 24141641,
+              "name": "leo.papais"
+            },
+            {
+              "profileId": 25489765,
+              "name": "Tipe"
+            }
+          ]
+        },
+        {
+          "matchId": 528061872,
+          "civ": "Burgundians",
+          "map": "Arabia",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-15",
+          "startedAt": "2026-12-15T23:21:36.000Z",
+          "dur": 1409,
+          "opponents": [
+            {
+              "profileId": 23456665,
+              "name": "lucasferraro.lp"
+            },
+            {
+              "profileId": 22706977,
+              "name": "Sm0k1nG040"
+            },
+            {
+              "profileId": 19069715,
+              "name": "DPtheBananaKing"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 25489765,
+              "name": "Tipe"
+            },
+            {
+              "profileId": 24141641,
+              "name": "leo.papais"
+            }
+          ]
+        },
+        {
+          "matchId": 528056738,
+          "civ": "Ethiopians",
+          "map": "Arabia",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-15",
+          "startedAt": "2026-12-15T22:49:16.000Z",
+          "dur": 1735,
+          "opponents": [
+            {
+              "profileId": 10526066,
+              "name": "Sneider"
+            },
+            {
+              "profileId": 15171416,
+              "name": "Ratman"
+            },
+            {
+              "profileId": 15171765,
+              "name": "Genghis Kiel"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 25489765,
+              "name": "Tipe"
+            },
+            {
+              "profileId": 24141641,
+              "name": "leo.papais"
+            }
+          ]
+        },
         {
           "matchId": 527385933,
           "civ": "Ethiopians",
