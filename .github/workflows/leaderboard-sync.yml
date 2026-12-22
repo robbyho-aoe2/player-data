@@ -44,20 +44,9 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Sync PC leaderboards
-        run: |
-          ARGS="--leaderboards rm_1v1,rm_team --group pc"
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            ARGS="$ARGS --dry-run"
-          fi
-          python3 leaderboard_sync.py $ARGS
-
+      # Console players only (2026-12-22). The site's leaderboard lists console players, and the PC ladders would add
+      # about 19,600 more player histories to a repo that is already ~14 GB.
       - name: Sync console leaderboards
-        # Runs after PC on purpose — leaderboard_sync.py inserts new finds
-        # at the FRONT of backfill_queue.json, so whichever sync runs last
-        # ends up closest to the front. backfill.yml's own console-first
-        # sort already guarantees console jumps the PC backlog regardless,
-        # but this keeps the on-disk queue order intuitive too.
         run: |
           ARGS="--leaderboards rm_1v1_console,rm_team_console --group console"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
