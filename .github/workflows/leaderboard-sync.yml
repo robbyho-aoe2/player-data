@@ -10,8 +10,10 @@ on:
         required: false
         default: "false"
 
+# Its own group: in the shared player-data-write group a waiting run was bumped by (or bumped) the next Backfill, and
+# Backfill runs most of the day. The two shared files are merged record by record below if both changed them.
 concurrency:
-  group: player-data-write
+  group: leaderboard-sync
   cancel-in-progress: false
 
 jobs:
@@ -21,8 +23,18 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Checkout repo
+      # The repo is ~14 GB. A full checkout took 40 minutes and pushed this job past its time limit, so the new
+      # players it found were thrown away. It only needs two scripts and the two files it rewrites.
+      - name: Checkout repo (only the files this job uses)
         uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /leaderboard_sync.py
+            /merge_shared.py
+            /players.json
+            /data/backfill_queue.json
+          sparse-checkout-cone-mode: false
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -59,5 +71,24 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add players.json data/backfill_queue.json
-          git diff --staged --quiet || git commit -m "chore: leaderboard sync — new players discovered $(date -u '+%Y-%m-%d')"
-          git pull --rebase && git push || echo "Nothing to push"
+          if git diff --staged --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "chore: leaderboard sync — new players discovered $(date -u '+%Y-%m-%d')"
+          # Same retry as backfill.yml: rebase by hand and let merge_shared.py merge the two shared files by record.
+          for attempt in 1 2 3 4; do
+            git fetch -q origin main
+            if ! git rebase origin/main; then
+              if python3 merge_shared.py && [ -z "$(git diff --name-only --diff-filter=U)" ]; then
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort 2>/dev/null || true; sleep $((10 * attempt)); continue; }
+              else
+                git rebase --abort 2>/dev/null || true
+                sleep $((10 * attempt)); continue
+              fi
+            fi
+            git push && exit 0
+            sleep $((10 * attempt))
+          done
+          echo "::error::Could not push the new players"
+          exit 1
