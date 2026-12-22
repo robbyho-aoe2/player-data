@@ -6,7 +6,7 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 27,
-        "pulledDate": "2026-12-20",
+        "pulledDate": "2026-12-22",
         "latestRating": 754,
         "peakRating": 795
       },
@@ -475,18 +475,86 @@
     "Team Console": {
       "meta": {
         "totalGames": 0,
-        "pulledDate": "2026-12-20"
+        "pulledDate": "2026-12-22"
       },
       "matches": []
     },
     "1v1 PC": {
       "meta": {
-        "totalGames": 46,
-        "pulledDate": "2026-12-20",
-        "latestRating": 396,
+        "totalGames": 50,
+        "pulledDate": "2026-12-22",
+        "latestRating": 382,
         "peakRating": 572
       },
       "matches": [
+        {
+          "matchId": 529353668,
+          "civ": "Koreans",
+          "map": "Arena",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-21",
+          "startedAt": "2026-12-21T20:25:50.000Z",
+          "dur": 2361,
+          "opponents": [
+            {
+              "profileId": 22491791,
+              "name": "Death24"
+            }
+          ],
+          "teammates": []
+        },
+        {
+          "matchId": 529345478,
+          "civ": "Koreans",
+          "map": "Fortress",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-21",
+          "startedAt": "2026-12-21T19:50:04.000Z",
+          "dur": 2034,
+          "opponents": [
+            {
+              "profileId": 24227464,
+              "name": "hasimozkasap"
+            }
+          ],
+          "teammates": []
+        },
+        {
+          "matchId": 529130187,
+          "civ": "Koreans",
+          "map": "Mediterranean",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-20",
+          "startedAt": "2026-12-20T20:16:45.000Z",
+          "dur": 2938,
+          "opponents": [
+            {
+              "profileId": 24798024,
+              "name": "papamono"
+            }
+          ],
+          "teammates": []
+        },
+        {
+          "matchId": 529114987,
+          "civ": "Persians",
+          "map": "Fortress",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-20",
+          "startedAt": "2026-12-20T19:13:03.000Z",
+          "dur": 2118,
+          "opponents": [
+            {
+              "profileId": 2201870,
+              "name": "kambala."
+            }
+          ],
+          "teammates": []
+        },
         {
           "matchId": 528889144,
           "civ": "Vietnamese",
@@ -1273,10 +1341,53 @@
     },
     "Team PC": {
       "meta": {
-        "totalGames": 0,
-        "pulledDate": "2026-12-20"
+        "totalGames": 1,
+        "pulledDate": "2026-12-22"
       },
-      "matches": []
+      "matches": [
+        {
+          "matchId": 529107371,
+          "civ": "Persians",
+          "map": "Black Forest",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-20",
+          "startedAt": "2026-12-20T18:40:51.000Z",
+          "dur": 1812,
+          "opponents": [
+            {
+              "profileId": 2486711,
+              "name": "likkus"
+            },
+            {
+              "profileId": 6213938,
+              "name": "supjason"
+            },
+            {
+              "profileId": 9019083,
+              "name": "omarsarwar07"
+            },
+            {
+              "profileId": 15342883,
+              "name": "Leutnant"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 2514752,
+              "name": "Tozumbao42"
+            },
+            {
+              "profileId": 7575533,
+              "name": "[KBRA] Oeseka"
+            },
+            {
+              "profileId": 25428583,
+              "name": "Tercio Viejo Estaliano"
+            }
+          ]
+        }
+      ]
     }
   },
   "country": "be",
