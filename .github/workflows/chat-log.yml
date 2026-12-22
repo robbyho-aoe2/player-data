@@ -1,0 +1,76 @@
+name: Chat Log
+
+# Nightly: read the in-game chat of every console game that finished since the last run (from AoE2 Companion's replay analysis)
+# and keep it. Writes data/chat/log-<date>.json (the messages), data/chat/seen.json (what is already done, plus replays that were
+# not ready and are retried for 3 days), data/chat-stats.json (running totals per player for a "chattiest players" board) and
+# data/chat-highlights.json (the last 21 days, per game, for the recent-game cards). See chat_log.py.
+#
+# About 900 console games a day at 4 to 15 MB of analysis each: roughly 40 to 60 minutes. The script stops itself after
+# CHAT_BUDGET_MIN minutes and leaves the rest for the next night.
+on:
+  schedule:
+    - cron: "25 9 * * *"
+  workflow_dispatch:
+    inputs:
+      max_games:
+        description: "Most games to read this run (blank = 1500)"
+        required: false
+        default: ""
+
+concurrency:
+  group: player-data-chat
+  cancel-in-progress: false
+
+jobs:
+  chat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout player-data (sparse)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            chat_log.py
+            data/console-roster.json
+            data/chat/
+            data/chat-stats.json
+            data/chat-highlights.json
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Read last night's chat
+        env:
+          CHAT_MAX_GAMES: ${{ github.event.inputs.max_games }}
+          CHAT_BUDGET_MIN: "110"
+        run: |
+          if [ -z "$CHAT_MAX_GAMES" ]; then unset CHAT_MAX_GAMES; fi
+          python3 chat_log.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/chat data/chat-stats.json data/chat-highlights.json
+          if git diff --staged --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -q -m "chore: chat log $(date -u '+%Y-%m-%d')"
+          for attempt in 1 2 3 4; do
+            if git pull -q --rebase && git push -q; then
+              echo "Pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "::warning::push attempt $attempt failed (likely a concurrent commit), resyncing and retrying"
+            git rebase --abort 2>/dev/null || true
+            sleep $((10 * attempt))
+          done
+          echo "::error::Failed to push the chat log after 4 attempts"
+          exit 1
