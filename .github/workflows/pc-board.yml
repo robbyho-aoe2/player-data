@@ -1,0 +1,50 @@
+name: PC Board
+
+# Every 6 hours: collect both PC ranked ladders (about 1,150 requests to AoE2 Companion) into pc-board.json for the site's
+# leaderboard. See pc_board.py. The file is published alone on the pc-board branch, which is replaced each run, so these
+# few MB never pile up in the repository's history.
+on:
+  schedule:
+    - cron: "40 */6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: player-data-pc-board
+  cancel-in-progress: false
+
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout the script
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            pc_board.py
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Collect the ladders
+        run: |
+          mkdir -p "$RUNNER_TEMP/board"
+          python3 pc_board.py "$RUNNER_TEMP/board/pc-board.json"
+
+      - name: Publish on the pc-board branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/board"
+          git init -q
+          git checkout -q -b pc-board
+          git add pc-board.json
+          git -c user.name="github-actions[bot]" -c user.email="github-actions[bot]@users.noreply.github.com" commit -q -m "PC ladders $(date -u '+%Y-%m-%d %H:%M')"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" pc-board
