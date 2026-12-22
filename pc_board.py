@@ -32,7 +32,7 @@ def get(url):
 
 
 def ladder(lb, max_pages):
-    found, total, page = {}, 0, 1
+    found, total, page, empty = {}, 0, 1, 0
     while True:
         j = get(f'{API}{lb}?page={page}&per_page={PER_PAGE}&language=en')
         got = j.get('players') or []
@@ -41,7 +41,9 @@ def ladder(lb, max_pages):
             found[p['profileId']] = p
         if page % 50 == 0:
             print(f'  {lb}: page {page}, {len(found)} of {total}', flush=True)
-        if len(got) < PER_PAGE or page >= max_pages:
+        # a page in the middle can come back a player or two short, so the total decides where the ladder ends, not the page size
+        empty = 0 if got else empty + 1
+        if page * PER_PAGE >= total or page >= max_pages or empty >= 3:
             return found, total
         page += 1
         time.sleep(PAUSE)
