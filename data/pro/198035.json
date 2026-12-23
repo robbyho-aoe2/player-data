@@ -6,25 +6,42 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 0,
-        "pulledDate": "2026-12-22"
+        "pulledDate": "2026-12-23"
       },
       "matches": []
     },
     "Team Console": {
       "meta": {
         "totalGames": 0,
-        "pulledDate": "2026-12-22"
+        "pulledDate": "2026-12-23"
       },
       "matches": []
     },
     "1v1 PC": {
       "meta": {
-        "totalGames": 1756,
-        "pulledDate": "2026-12-22",
-        "latestRating": 2745,
+        "totalGames": 1757,
+        "pulledDate": "2026-12-23",
+        "latestRating": 2735,
         "peakRating": 2780
       },
       "matches": [
+        {
+          "matchId": 529679436,
+          "civ": "Dravidians",
+          "map": "MegaRandom",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-23",
+          "startedAt": "2026-12-23T08:23:51.000Z",
+          "dur": 1569,
+          "opponents": [
+            {
+              "profileId": 8793414,
+              "name": "Lewis"
+            }
+          ],
+          "teammates": []
+        },
         {
           "matchId": 529455993,
           "civ": "Italians",
@@ -17178,12 +17195,64 @@
     },
     "Team PC": {
       "meta": {
-        "totalGames": 127,
-        "pulledDate": "2026-12-22",
-        "latestRating": 1948,
+        "totalGames": 129,
+        "pulledDate": "2026-12-23",
+        "latestRating": 1926,
         "peakRating": 1948
       },
       "matches": [
+        {
+          "matchId": 529678985,
+          "civ": "Spanish",
+          "map": "Black Forest",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-23",
+          "startedAt": "2026-12-23T08:18:48.000Z",
+          "dur": 166,
+          "opponents": [
+            {
+              "profileId": 413565,
+              "name": "\u6ed1\u897f\u5217\u592b\u65af\u7a3d"
+            },
+            {
+              "profileId": 923351,
+              "name": "Zwingen"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 2534796,
+              "name": "Eugenius"
+            }
+          ]
+        },
+        {
+          "matchId": 529676356,
+          "civ": "Spanish",
+          "map": "Arena",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-23",
+          "startedAt": "2026-12-23T07:46:33.000Z",
+          "dur": 1813,
+          "opponents": [
+            {
+              "profileId": 23251397,
+              "name": "MeowMe"
+            },
+            {
+              "profileId": 4298865,
+              "name": "Vinch"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 12893749,
+              "name": "VolcanLoup"
+            }
+          ]
+        },
         {
           "matchId": 529460293,
           "civ": "Britons",
