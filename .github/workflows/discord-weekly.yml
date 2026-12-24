@@ -2,9 +2,10 @@ name: Discord Weekly Movers
 
 on:
   schedule:
-    # Monday 11:00 UTC. The Cloudflare Worker posts the result at 13:00 UTC (8 AM ET) the same morning,
-    # and refuses to post numbers older than two days, so a missed run means a skipped post, never a stale one.
-    - cron: "0 11 * * 1"
+    # Monday 03:23 UTC (Sunday night ET). GitHub has started this up to 9 hours late, so it runs well ahead of time. The
+    # Cloudflare Worker posts the result from 13:00 UTC (8 AM ET) Monday, as soon as fresh numbers are there, and never
+    # posts numbers older than two days.
+    - cron: "23 3 * * 1"
   workflow_dispatch:
 
 concurrency:
