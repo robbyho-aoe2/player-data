@@ -1,10 +1,12 @@
 """Collect both PC ranked ladders from AoE2 Companion into one small file for the site's leaderboard.
 
-Writes a JSON file: {"asOf", "totals", "cols", "players": [[id, name, country, 1v1 rating, peak, games, team rating, peak, games]]}.
+Writes a JSON file: {"asOf", "totals", "cols", "players": [[id, name, country, 1v1 rating, peak, games, team rating, peak, games, last day]]}.
+"last day" is the day (days since 1970) of the last ranked game on either ladder, 0 if unknown.
 The ladder only comes 100 players at a time (about 1,150 requests), so requests go one after another with a short pause.
 Nothing is written unless nearly all of both ladders arrived, so a bad run leaves the last good file in place.
 PC_BOARD_MAX_PAGES limits the pages per ladder, for testing.
 """
+import calendar
 import json
 import os
 import sys
@@ -29,6 +31,13 @@ def get(url):
             print(f'  retry in {wait}s: {e}', flush=True)
             time.sleep(wait)
     raise SystemExit(f'gave up on {url}')
+
+
+def day(stamp):
+    try:
+        return calendar.timegm(time.strptime(stamp[:19], '%Y-%m-%dT%H:%M:%S')) // 86400
+    except (TypeError, ValueError):
+        return 0
 
 
 def ladder(lb, max_pages):
@@ -62,12 +71,13 @@ def main(out):
         for pid, p in found.items():
             row = rows.get(pid)
             if row is None:
-                row = rows[pid] = [pid, p.get('name') or str(pid), p.get('country') or ''] + [None] * (3 * len(LADDERS))
+                row = rows[pid] = [pid, p.get('name') or str(pid), p.get('country') or ''] + [None] * (3 * len(LADDERS)) + [0]
             row[3 + 3 * i:6 + 3 * i] = [p.get('rating'), p.get('maxRating'), p.get('games')]
+            row[-1] = max(row[-1], day(p.get('lastMatchTime')))
     board = {
         'asOf': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()),
         'totals': totals,
-        'cols': ['id', 'name', 'country', '1v1', '1v1 peak', '1v1 games', 'team', 'team peak', 'team games'],
+        'cols': ['id', 'name', 'country', '1v1', '1v1 peak', '1v1 games', 'team', 'team peak', 'team games', 'last day'],
         'players': list(rows.values()),
     }
     with open(out, 'w', encoding='utf-8') as f:
