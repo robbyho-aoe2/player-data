@@ -131,9 +131,14 @@ def compute_alltime_and_growth(players, this_date, prior_date):
 
 def compute_game_breakdown(players, start, end):
     """Dedup by matchId per ladder, size Team Console matches by
-    1 + len(teammates) to split 2v2/3v3/4v4 apart."""
+    1 + len(teammates) to split 2v2/3v3/4v4 apart.
+
+    A few team records list no teammates. Such a game still counts in the total,
+    but it gets no size of its own: a "1v1" size here would overwrite the real
+    1v1 ladder count. Where players' records disagree about one game, the largest
+    size wins, so no game is counted twice."""
     seen_1v1 = set()
-    seen_by_size = defaultdict(set)
+    team_size = {}
 
     for p in players:
         ladders = p.get("ladders", {})
@@ -143,13 +148,14 @@ def compute_game_breakdown(players, start, end):
         for m in ladders.get("Team Console", {}).get("matches", []):
             if not in_window(m.get("date"), start, end):
                 continue
-            size = 1 + len(m.get("teammates") or [])
-            seen_by_size[size].add(m.get("matchId"))
+            mid = m.get("matchId")
+            team_size[mid] = max(team_size.get(mid, 0), 1 + len(m.get("teammates") or []))
 
     breakdown = {"1v1": len(seen_1v1)}
-    for size in sorted(seen_by_size):
-        breakdown[f"{size}v{size}"] = len(seen_by_size[size])
-    breakdown["total"] = len(seen_1v1) + sum(len(v) for v in seen_by_size.values())
+    for size in sorted(set(team_size.values())):
+        if size > 1:
+            breakdown[f"{size}v{size}"] = sum(1 for v in team_size.values() if v == size)
+    breakdown["total"] = len(seen_1v1) + len(team_size)
     return breakdown
 
 
