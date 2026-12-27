@@ -189,7 +189,7 @@ def upsets(players, history, start, end, top=5, min_duration=300):
 
 
 def movers(players, ratings, start, end, year_start_date, top=10):
-    recent = (datetime.fromisoformat(year_start_date) - timedelta(days=90)).date().isoformat()
+    recent = (datetime.fromisoformat(year_start_date) - timedelta(days=365)).date().isoformat()   # anyone who played the year before
     late = (datetime.fromisoformat(end) - timedelta(days=90)).date().isoformat()
     rows, now_board, start_board = [], [], []
     for p in players:
@@ -322,6 +322,40 @@ def civ_debuts(players, start, end, prior_start, prior_end):
     return rows
 
 
+def game_totals(players, start, end):
+    by_size = wx.compute_game_breakdown(players, start, end)
+    totals = wx.compute_alltime_and_growth(players, end, start)
+    totals.update({"windowCombined": by_size["total"], "window1v1": totals["growth1v1"], "windowTeam": totals["growthTeam"],
+                   "windowBySize": by_size, "lowActivityCaveat": False})
+    return totals
+
+
+def recount(players, out_path, start, end, first_day):
+    with open(out_path, encoding="utf-8") as f:
+        report = json.load(f)
+    end = report["windowEnd"]
+    old_totals, old_new = report["totalGames"], report["biggestMovers"]["newTop20"]
+    report["totalGames"] = game_totals(players, start, end)
+    # ratings at both ends are already in the player index: now, and now minus the year's change
+    ratings = {}
+    for p in players:
+        row = report["playerIndex"].get(str(p["profileId"])) or {}
+        now, change = row.get("elo1v1"), row.get("elo1v1Change")
+        ratings[p["profileId"]] = {"1v1 Console": (now - change if now is not None and change is not None else None, now)}
+    report["biggestMovers"]["newTop20"] = movers(players, ratings, start, end, first_day)["newTop20"]
+    with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(report, f, separators=(",", ":"))
+    print("game counts before:", old_totals["windowBySize"], "after:", report["totalGames"]["windowBySize"])
+    print("new to the top 20 before:", [p["name"] for p in old_new])
+    print("new to the top 20 after:", [p["name"] for p in report["biggestMovers"]["newTop20"]])
+    lone = [(m["date"], m["matchId"]) for p in players for m in p["ladders"]["Team Console"]["matches"]
+            if wx.in_window(m.get("date"), start, end) and not m.get("teammates")]
+    months = defaultdict(int)
+    for d, _ in lone:
+        months[d[:7]] += 1
+    print(f"team records with no teammates: {len(lone)}, by month {dict(sorted(months.items()))}, latest {sorted(lone)[-5:]}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--year", type=int, default=2026)
@@ -329,6 +363,8 @@ def main():
     ap.add_argument("--out", default=None)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--no-customs", action="store_true", help="skip the custom-game pull (for a quick test)")
+    ap.add_argument("--recount", action="store_true",
+                    help="only redo the game counts and New to the top 20 in an existing report, from the player files (no API)")
     a = ap.parse_args()
     out_path = a.out or f"data/year-recaps/console-{a.year}.json"
     # half-open (start, end], the weekly convention: the last day of the year before is the excluded boundary
@@ -341,6 +377,8 @@ def main():
     print(f"{len(players)} console players loaded", flush=True)
     if not players:
         raise SystemExit("no player files")
+    if a.recount:
+        return recount(players, out_path, start, end, first_day)
     ids = {p["profileId"] for p in players}
     names = {p["profileId"]: p["name"] for p in players}
     active_ids = sorted(p["profileId"] for p in players
@@ -363,10 +401,7 @@ def main():
     snap_start = {str(pid): {"rating1v1": r["1v1 Console"][0], "ratingTeam": r["Team Console"][0]} for pid, r in ratings.items()}
     snap_end = {str(pid): {"rating1v1": r["1v1 Console"][1], "ratingTeam": r["Team Console"][1]} for pid, r in ratings.items()}
 
-    by_size = wx.compute_game_breakdown(players, start, end)
-    totals = wx.compute_alltime_and_growth(players, end, start)
-    totals.update({"windowCombined": by_size["total"], "window1v1": totals["growth1v1"], "windowTeam": totals["growthTeam"],
-                   "windowBySize": by_size, "lowActivityCaveat": False})
+    totals = game_totals(players, start, end)
     civs = wx.compute_civ_popularity(players, start, end, prior_start, start, min_games=500)
     civs["newCivsDebut"] = civ_debuts(players, start, end, prior_start, start)
     rows = rivalry_rows(a.data_dir, names, start, end)
