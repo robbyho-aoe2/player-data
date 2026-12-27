@@ -6,16 +6,182 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 0,
-        "pulledDate": "2026-12-18"
+        "pulledDate": "2026-12-27"
       },
       "matches": []
     },
     "Team Console": {
       "meta": {
-        "totalGames": 7,
-        "pulledDate": "2026-12-18"
+        "totalGames": 13,
+        "pulledDate": "2026-12-27",
+        "latestRating": 914,
+        "peakRating": 945
       },
       "matches": [
+        {
+          "matchId": 530534801,
+          "civ": "Turks",
+          "map": "Arena",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-27",
+          "startedAt": "2026-12-27T02:08:03.000Z",
+          "dur": 2760,
+          "opponents": [
+            {
+              "profileId": 13362949,
+              "name": "chucknorris7112"
+            },
+            {
+              "profileId": 13542960,
+              "name": "StalePoet424128"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 12876780,
+              "name": "YungCeffy"
+            }
+          ]
+        },
+        {
+          "matchId": 530526793,
+          "civ": "Spanish",
+          "map": "MegaRandom",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-27",
+          "startedAt": "2026-12-27T01:19:59.000Z",
+          "dur": 832,
+          "opponents": [
+            {
+              "profileId": 19195048,
+              "name": "Elmochicrak"
+            },
+            {
+              "profileId": 3361127,
+              "name": "ADIO 001"
+            },
+            {
+              "profileId": 12551734,
+              "name": "KronosX6104"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 14106725,
+              "name": "BUTTNA"
+            },
+            {
+              "profileId": 12876780,
+              "name": "YungCeffy"
+            }
+          ]
+        },
+        {
+          "matchId": 530509927,
+          "civ": "Magyars",
+          "map": "Black Forest",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-26",
+          "startedAt": "2026-12-26T23:43:06.000Z",
+          "dur": 2912,
+          "opponents": [
+            {
+              "profileId": 22114054,
+              "name": "MikeAvenue34"
+            },
+            {
+              "profileId": 13234575,
+              "name": "bjaded"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 12876780,
+              "name": "YungCeffy"
+            }
+          ]
+        },
+        {
+          "matchId": 530508945,
+          "civ": "Magyars",
+          "map": "Black Forest",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-26",
+          "startedAt": "2026-12-26T23:37:32.000Z",
+          "dur": 171,
+          "opponents": [
+            {
+              "profileId": 13234575,
+              "name": "bjaded"
+            },
+            {
+              "profileId": 18235824,
+              "name": "LordTitus5764"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 12876780,
+              "name": "YungCeffy"
+            }
+          ]
+        },
+        {
+          "matchId": 530502923,
+          "civ": "Magyars",
+          "map": "Nomad",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-26",
+          "startedAt": "2026-12-26T23:07:07.000Z",
+          "dur": 1217,
+          "opponents": [
+            {
+              "profileId": 13977513,
+              "name": "JWdirTy09"
+            },
+            {
+              "profileId": 12597940,
+              "name": "JackOfBladze 01"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 12876780,
+              "name": "YungCeffy"
+            }
+          ]
+        },
+        {
+          "matchId": 530487371,
+          "civ": "Britons",
+          "map": "Black Forest",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-26",
+          "startedAt": "2026-12-26T21:55:28.000Z",
+          "dur": 2994,
+          "opponents": [
+            {
+              "profileId": 13234575,
+              "name": "bjaded"
+            },
+            {
+              "profileId": 22114054,
+              "name": "MikeAvenue34"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 12876780,
+              "name": "YungCeffy"
+            }
+          ]
+        },
         {
           "matchId": 528469630,
           "civ": "Mongols",
@@ -219,7 +385,7 @@
     "1v1 PC": {
       "meta": {
         "totalGames": 2,
-        "pulledDate": "2026-12-18"
+        "pulledDate": "2026-12-27"
       },
       "matches": [
         {
@@ -261,7 +427,7 @@
     "Team PC": {
       "meta": {
         "totalGames": 1,
-        "pulledDate": "2026-12-18"
+        "pulledDate": "2026-12-27"
       },
       "matches": [
         {
@@ -293,5 +459,8 @@
       ]
     }
   },
-  "platform": "Xbox"
+  "platform": "Xbox",
+  "country": "us",
+  "countryIcon": "\ud83c\uddfa\ud83c\uddf8",
+  "countryName": "United States of America"
 }
