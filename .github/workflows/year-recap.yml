@@ -1,0 +1,62 @@
+name: Year Recap
+
+# Manual: builds data/year-recaps/console-<year>.json, the "All of <year>" entry in the Weekly Recap on aoe2autoscout.com
+# (insights.html). See build_year_recap.py. Reads the console player files and the AoE2Companion API, writes only that one file.
+# Run it again any time for fresher numbers, and once after the year ends for the final ones.
+
+on:
+  workflow_dispatch:
+    inputs:
+      year:
+        description: "Year to build"
+        required: false
+        default: "2026"
+
+concurrency:
+  group: year-recap
+  cancel-in-progress: false
+
+jobs:
+  year:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /*.py
+            data/console
+            data/year-recaps
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build the year recap
+        env:
+          YEAR: ${{ github.event.inputs.year || '2026' }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python3 build_year_recap.py --year "$YEAR"
+          git add "data/year-recaps/console-$YEAR.json"
+          if git diff --staged --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -q -m "chore: $YEAR year recap, $(date -u '+%Y-%m-%d')"
+          for attempt in 1 2 3; do
+            if git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
+            git fetch -q origin main
+            git rebase -q origin/main || { echo "rebase failed"; exit 1; }
+          done
+          echo "Gave up after 3 attempts; run it again."
+          exit 1
