@@ -11,6 +11,11 @@ on:
         description: "Year to build"
         required: false
         default: "2026"
+      recount:
+        description: "Only redo game counts and New to the top 20 (quick, no API)"
+        type: boolean
+        required: false
+        default: false
 
 concurrency:
   group: year-recap
@@ -42,11 +47,12 @@ jobs:
       - name: Build the year recap
         env:
           YEAR: ${{ github.event.inputs.year || '2026' }}
+          RECOUNT: ${{ github.event.inputs.recount == 'true' && '--recount' || '' }}
           PYTHONUNBUFFERED: "1"
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          python3 build_year_recap.py --year "$YEAR"
+          python3 build_year_recap.py --year "$YEAR" $RECOUNT
           git add "data/year-recaps/console-$YEAR.json"
           if git diff --staged --quiet; then
             echo "Nothing to commit."
