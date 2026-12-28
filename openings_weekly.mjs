@@ -156,7 +156,9 @@ const GROUPS = {
   'Elephants': ['Battle Elephant', 'Ballista Elephant', 'Elephant Archer'],
   'Gunpowder': ['Organ Gun', 'Hand Cannoneer'], 'Longbowmen': ['Longbowman'], 'Teutonic Knights': ['Teutonic Knight'], 'Mangudai': ['Mangudai'],
   'Throwing Axemen': ['Throwing Axeman'], 'Mamelukes': ['Mameluke'], 'Gbeto': ['Gbeto'],
-  'Siege': ['Petard', 'Hussite Wagon', 'Battering Ram', 'Capped Ram', 'Siege Ram', 'Onager', 'Siege Onager', 'Heavy Scorpion', 'Siege Tower', 'Traction Trebuchet', 'Rocket Cart', 'Mangonel', 'Scorpion', 'Trebuchet', 'Bombard Cannon'],
+  // siege by kind: "Siege" alone does not tell a player what is coming
+  'Scorpions': ['Scorpion', 'Heavy Scorpion'], 'Mangonels': ['Mangonel', 'Onager', 'Siege Onager'], 'Rams': ['Battering Ram', 'Capped Ram', 'Siege Ram', 'Siege Tower'],
+  'Trebuchets': ['Trebuchet', 'Traction Trebuchet'], 'Bombard Cannons': ['Bombard Cannon'], 'Rocket Carts': ['Rocket Cart'], 'Hussite Wagons': ['Hussite Wagon'], 'Petards': ['Petard'],
 };
 const SHIPS = {
   'Galleys': ['Galley', 'War Galley', 'Galleon'], 'Fire ships': ['Fire Galley', 'Fire Ship', 'Fast Fire Ship'],
@@ -166,11 +168,19 @@ const SHIPS = {
 };
 const table = g => Object.fromEntries(Object.entries(g).flatMap(([k, v]) => v.map(n => [n, k])));
 const LAND = table(GROUPS), WATER = table(SHIPS);
+// anything not in a group above is a civ's own unit: name it ("Elite" dropped, made plural)
+const SAME_PLURAL = new Set(['Samurai', 'Arambai', 'Chu Ko Nu', 'Liao Dao', 'Leitis']);
+const uniqueName = n => {
+  const u = n.replace(/^Elite /, '');
+  if (SAME_PLURAL.has(u) || /(s|Cavalry)$/.test(u)) return u;
+  if (/man$/.test(u)) return u.replace(/man$/, 'men');
+  return /[^aeiou]y$/.test(u) ? u.replace(/y$/, 'ies') : u + 's';
+};
 const IGNORE = new Set(['Fishing Ship', 'Trade Cart', 'Trade Cog', 'Transport Ship', 'Monk', 'Missionary', 'Llama', 'Villager']);
 
 function classify(s) {
   if (s.f == null) return null;
-  const tally = list => { const c = {}; for (const [, name, n] of list) { const g = WATER[name] || LAND[name] || 'Unique unit'; c[g] = (c[g] || 0) + n; } return Object.entries(c).sort((a, b) => b[1] - a[1]); };
+  const tally = list => { const c = {}; for (const [, name, n] of list) { const g = WATER[name] || LAND[name] || uniqueName(name); c[g] = (c[g] || 0) + n; } return Object.entries(c).sort((a, b) => b[1] - a[1]); };
   const fight = s.u.filter(u => !IGNORE.has(u[1]));
   const pre = fight.filter(u => s.c == null || u[0] < s.c), post = fight.filter(u => s.c != null && u[0] >= s.c).slice(0, 8);
   const land = tally(pre.filter(u => !WATER[u[1]])), sea = tally(pre.filter(u => WATER[u[1]]));
