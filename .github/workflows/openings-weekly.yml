@@ -1,9 +1,9 @@
 name: Openings Weekly
 
-# Every Monday: download the last week's recordings of ranked console 1v1s where both players are 1600+, keep what each side
-# did (data/openings/sides-*.json) and rebuild data/openings/summary.json, which "How to play this matchup" on
-# aoe2autoscout.com reads. Recordings expire, so this has to run regularly. See openings_weekly.mjs.
-# The replay reader is taken from the live civ-lookup repo, so fixes to it apply here too.
+# Every Monday: download the last week's recordings of ranked console games, keep what every player did and rebuild the
+# summaries in data/openings. Three groups kept apart: 1v1 both 1600+ (summary.json, which "How to play this matchup" on
+# aoe2autoscout.com reads), 1v1 both 1400+, and team games. Recordings expire, so this has to run regularly.
+# See openings_weekly.mjs. The replay reader is taken from the live civ-lookup repo, so fixes to it apply here too.
 on:
   schedule:
     - cron: "40 9 * * 1"
@@ -16,7 +16,7 @@ on:
       max_games:
         description: "Most games to fetch this run"
         required: false
-        default: "700"
+        default: "6000"
 
 concurrency:
   group: openings-weekly
@@ -25,7 +25,7 @@ concurrency:
 jobs:
   openings:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 355
     permissions:
       contents: write
     steps:
@@ -55,7 +55,7 @@ jobs:
         env:
           READER_DIR: ${{ runner.temp }}/reader
           DAYS: ${{ github.event.inputs.days || '10' }}
-          MAX_GAMES: ${{ github.event.inputs.max_games || '700' }}
+          MAX_GAMES: ${{ github.event.inputs.max_games || '6000' }}
         run: node openings_weekly.mjs
 
       - name: Commit and push if changed
