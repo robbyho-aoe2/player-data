@@ -1,13 +1,13 @@
 # Console openings, 1v1 with both players 1400+ (not both 1600+)
 
-840 games, 1656 player records, 2026-11-26 to 2026-12-27. Updated 2026-12-28. "Games" counts player records.
+846 games, 1668 player records, 2026-11-26 to 2026-12-27. Updated 2026-12-28. "Games" counts player records.
 
 ## By map type
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| closed | 535 | Fast Castle 93%, Men-at-Arms 3%, Scouts 2% | Spearmen 11%, Scouts 8% |
-| open | 493 | Scouts 23%, Archers 17%, Men-at-Arms 12% | Knights 15%, Archers 15% |
+| closed | 541 | Fast Castle 93%, Men-at-Arms 3%, Scouts 2% | Spearmen 11%, Scouts 8% |
+| open | 499 | Scouts 22%, Archers 17%, Men-at-Arms 13% | Knights 15%, Archers 14% |
 | other | 336 | Fast Castle 22%, Scouts 21%, Archers 14% | Knights 16%, Archers 12% |
 | hybrid | 113 | Fast Castle 19%, Hulks 17%, Scouts 16% | Knights 13%, Scouts 11% |
 | nomad | 109 | Fast Castle 46%, Men-at-Arms 15%, Hulks 10% | Knights 12%, Archers 10% |
@@ -17,8 +17,8 @@
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| Arena | 453 | Fast Castle 92%, Men-at-Arms 3%, Scouts 2% | Spearmen 11%, Archers 9% |
-| Arabia | 394 | Scouts 21%, Archers 19%, Men-at-Arms 12% | Archers 16%, Knights 15% |
+| Arena | 459 | Fast Castle 92%, Men-at-Arms 3%, Scouts 2% | Spearmen 11%, Archers 8% |
+| Arabia | 400 | Scouts 21%, Archers 19%, Men-at-Arms 13% | Archers 16%, Knights 16% |
 | MegaRandom | 259 | Scouts 23%, Fast Castle 23%, Archers 12% | Knights 17%, Spearmen 12% |
 | Mediterranean | 113 | Fast Castle 19%, Hulks 17%, Scouts 16% | Knights 13%, Scouts 11% |
 | Nomad | 109 | Fast Castle 46%, Men-at-Arms 15%, Hulks 10% | Knights 12%, Archers 10% |
@@ -33,15 +33,16 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 41 | Men-at-Arms 56%, Men-at-Arms + Archers 7%, Fast Castle 7% | Men-at-Arms 37%, Skirmishers 12% |
+| All maps | 42 | Men-at-Arms 55%, Fast Castle 10%, Men-at-Arms + Archers 7% | Men-at-Arms 36%, Skirmishers 12% |
 | open | 17 | Men-at-Arms 47%, Men-at-Arms + Archers 18%, Skirmishers + Men-at-Arms 12% | Men-at-Arms 47%, Spearmen 18% |
 | other | 13 | Men-at-Arms 62%, Men-at-Arms + Skirmishers 8%, Spearmen + Men-at-Arms 8% | Skirmishers 23%, Men-at-Arms 23% |
-| closed | 5 | Men-at-Arms 80%, Fast Castle 20% | Men-at-Arms 40%, Composite Bowmen 20% |
+| closed | 6 | Men-at-Arms 67%, Fast Castle 33% | Men-at-Arms 33%, Composite Bowmen 17% |
 | water | 3 | Galleys 67%, Hulks 33% | Men-at-Arms 33%, Composite Bowmen 33% |
 | hybrid | 2 | Men-at-Arms 100% | Men-at-Arms 50% |
 | nomad | 1 | Men-at-Arms 100% |  |
 | Arabia | 14 | Men-at-Arms 50%, Men-at-Arms + Archers 14%, Skirmishers + Men-at-Arms 14% | Men-at-Arms 50%, Spearmen 14% |
 | MegaRandom | 9 | Men-at-Arms 56%, Men-at-Arms + Skirmishers 11%, Spearmen + Men-at-Arms 11% | Men-at-Arms 33%, Skirmishers 22% |
+| Arena | 5 | Men-at-Arms 80%, Fast Castle 20% | Men-at-Arms 40%, Warrior Priests 20% |
 
 ## Aztecs
 
@@ -78,11 +79,11 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 37 | Fast Castle 84%, Archers 11%, Spearmen 5% | Spearmen 27%, Archers 19% |
-| closed | 30 | Fast Castle 100% | Spearmen 33%, Archers 17% |
+| All maps | 38 | Fast Castle 84%, Archers 11%, Spearmen 5% | Spearmen 29%, Archers 18% |
+| closed | 31 | Fast Castle 100% | Spearmen 35%, Archers 16% |
 | open | 4 | Archers 75%, Spearmen 25% | Archers 50%, Skirmishers 25% |
 | other | 3 | Spearmen 33%, Archers 33%, Fast Castle 33% | Hussite Wagons 33%, Cavalry Archers 33% |
-| Arena | 27 | Fast Castle 100% | Spearmen 30%, Archers 19% |
+| Arena | 28 | Fast Castle 100% | Spearmen 32%, Archers 18% |
 
 ## Britons
 
@@ -99,15 +100,15 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 33 | Fast Castle 48%, Men-at-Arms 30%, Scouts 3% | Konniks 24%, Men-at-Arms 21% |
+| All maps | 34 | Fast Castle 47%, Men-at-Arms 29%, Spearmen 6% | Konniks 24%, Men-at-Arms 21% |
 | closed | 15 | Fast Castle 100% | Konniks 40%, Rams 27% |
-| open | 13 | Men-at-Arms 46%, Fast Castle 8%, Scouts 8% | Men-at-Arms 23%, Skirmishers 15% |
+| open | 14 | Men-at-Arms 43%, Spearmen 14%, Fast Castle 7% | Men-at-Arms 21%, Spearmen 14% |
 | nomad | 2 | Men-at-Arms 100% | Men-at-Arms 50% |
 | other | 1 | Spearmen + Men-at-Arms 100% | Spearmen 100% |
 | hybrid | 1 | Men-at-Arms 100% | Men-at-Arms 100% |
 | water | 1 | Men-at-Arms 100% | Konniks 100% |
+| Arabia | 14 | Men-at-Arms 43%, Spearmen 14%, Fast Castle 7% | Men-at-Arms 21%, Spearmen 14% |
 | Arena | 14 | Fast Castle 100% | Konniks 36%, Rams 29% |
-| Arabia | 13 | Men-at-Arms 46%, Fast Castle 8%, Scouts 8% | Men-at-Arms 23%, Skirmishers 15% |
 
 ## Burgundians
 
@@ -132,12 +133,13 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 18 | Fast Castle 33%, Skirmishers 17%, Spearmen 17% | Knights 28%, Spearmen 17% |
+| All maps | 19 | Fast Castle 37%, Skirmishers 16%, Spearmen 16% | Knights 26%, Spearmen 16% |
 | other | 5 | Skirmishers 20%, Men-at-Arms 20%, Scouts 20% | Knights 40%, Skirmishers 20% |
+| closed | 5 | Fast Castle 100% | Scouts 40%, Cataphracts 20% |
 | open | 5 | Archers 40%, Spearmen + Archers 20%, Spearmen 20% | Cavalry Archers 20%, Spearmen 20% |
-| closed | 4 | Fast Castle 100% | Cataphracts 25%, Scouts 25% |
 | hybrid | 3 | Fire ships 33%, Skirmishers 33%, Spearmen 33% | Knights 33%, Spearmen 33% |
 | water | 1 | Fast Castle 100% | Fire ships 100% |
+| Arena | 5 | Fast Castle 100% | Scouts 40%, Cataphracts 20% |
 
 ## Celts
 
@@ -170,15 +172,15 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 60 | Scouts 37%, Fast Castle 20%, Scouts + Spearmen 13% | Knights 50%, Spearmen 25% |
+| All maps | 61 | Scouts 38%, Fast Castle 20%, Scouts + Spearmen 13% | Knights 51%, Spearmen 25% |
 | other | 23 | Scouts 52%, Fast Castle 17%, Spearmen 13% | Knights 61%, Spearmen 17% |
-| open | 18 | Spearmen 22%, Scouts + Spearmen 22%, Scouts 17% | Knights 39%, Spearmen 28% |
+| open | 19 | Spearmen 21%, Scouts + Spearmen 21%, Scouts 21% | Knights 42%, Spearmen 26% |
 | closed | 9 | Fast Castle 56%, Scouts 33%, Rams 11% | Knights 44%, Spearmen 22% |
 | hybrid | 7 | Scouts 57%, Spearmen 14%, Archers 14% | Knights 71%, Spearmen 29% |
 | nomad | 2 | Scouts + Spearmen 50%, Fast Castle 50% | Spearmen 50%, Cavalry Archers 50% |
 | water | 1 | Fast Castle 100% | Spearmen 100% |
+| Arabia | 17 | Scouts 24%, Spearmen 18%, Scouts + Spearmen 18% | Knights 41%, Spearmen 24% |
 | MegaRandom | 17 | Scouts 59%, Spearmen 18%, Fast Castle 12% | Knights 53%, Spearmen 24% |
-| Arabia | 16 | Spearmen 19%, Scouts + Spearmen 19%, Scouts 19% | Knights 38%, Spearmen 25% |
 | Arena | 7 | Fast Castle 43%, Scouts 43%, Rams 14% | Knights 43%, Spearmen 14% |
 | Mediterranean | 7 | Scouts 57%, Spearmen 14%, Archers 14% | Knights 71%, Spearmen 29% |
 | Cliffbound | 6 | Fast Castle 33%, Scouts 33%, Scouts + Spearmen 17% | Knights 83% |
@@ -226,12 +228,12 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 57 | Fast Castle 37%, Scouts 30%, Skirmishers 5% | Knights 39%, Throwing Axemen 23% |
-| open | 27 | Scouts 44%, Skirmishers 11%, Skirmishers + Scouts 7% | Knights 56%, Skirmishers 11% |
+| All maps | 58 | Fast Castle 36%, Scouts 29%, Skirmishers 5% | Knights 38%, Throwing Axemen 22% |
+| open | 28 | Scouts 43%, Skirmishers 11%, Scouts + Skirmishers 11% | Knights 54%, Spearmen 11% |
 | closed | 19 | Fast Castle 95%, Scouts 5% | Throwing Axemen 58%, Scouts 11% |
 | other | 8 | Scouts 50%, Men-at-Arms 25%, Fast Castle 25% | Knights 50%, Men-at-Arms 13% |
 | water | 3 | Scouts + Archers 33%, Hulks 33%, Fast Castle 33% | Knights 67%, Throwing Axemen 33% |
-| Arabia | 24 | Scouts 46%, Skirmishers 13%, Skirmishers + Scouts 8% | Knights 58%, Skirmishers 13% |
+| Arabia | 25 | Scouts 44%, Skirmishers 12%, Scouts + Skirmishers 12% | Knights 56%, Skirmishers 12% |
 | Arena | 16 | Fast Castle 94%, Scouts 6% | Throwing Axemen 56%, Scouts 13% |
 | MegaRandom | 8 | Scouts 50%, Men-at-Arms 25%, Fast Castle 25% | Knights 50%, Men-at-Arms 13% |
 
@@ -264,15 +266,15 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 147 | Fast Castle 51%, Archers 12%, Scouts 9% | Archers 26%, Scouts 19% |
+| All maps | 148 | Fast Castle 51%, Archers 11%, Scouts 9% | Archers 26%, Scouts 20% |
 | closed | 55 | Fast Castle 96%, Men-at-Arms 4% | Archers 42%, Scorpions 20% |
-| open | 38 | Scouts 26%, Fast Castle 16%, Archers 16% | Skirmishers 29%, Elephants 26% |
+| open | 39 | Scouts 26%, Fast Castle 15%, Archers 15% | Skirmishers 28%, Elephants 26% |
 | other | 28 | Archers 25%, Fast Castle 18%, Men-at-Arms 18% | Scouts 25%, Archers 18% |
 | hybrid | 12 | Fast Castle 42%, Hulks 17%, Scouts 8% | Archers 33%, Scouts 33% |
 | nomad | 10 | Fast Castle 40%, Archers 30%, Men-at-Arms 20% | Shrivamsha Riders 20%, Archers 20% |
 | water | 4 | Fast Castle 50%, Fire ships + Hulks 25%, Galleys 25% | Scouts 50%, Fire ships 25% |
 | Arena | 49 | Fast Castle 96%, Men-at-Arms 4% | Archers 47%, Scorpions 20% |
-| Arabia | 32 | Scouts 28%, Fast Castle 16%, Archers 13% | Elephants 28%, Skirmishers 25% |
+| Arabia | 33 | Scouts 27%, Fast Castle 15%, Archers 12% | Elephants 27%, Scouts 24% |
 | MegaRandom | 22 | Fast Castle 23%, Men-at-Arms 18%, Archers 18% | Scouts 23%, Archers 14% |
 | Mediterranean | 12 | Fast Castle 42%, Hulks 17%, Scouts 8% | Archers 33%, Scouts 33% |
 | Nomad | 10 | Fast Castle 40%, Archers 30%, Men-at-Arms 20% | Shrivamsha Riders 20%, Archers 20% |
@@ -447,12 +449,12 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 28 | Fast Castle 61%, Men-at-Arms 21%, Skirmishers 7% | Gbeto 25%, Men-at-Arms 21% |
-| closed | 14 | Fast Castle 93%, Men-at-Arms 7% | Gbeto 36%, Spearmen 21% |
+| All maps | 29 | Fast Castle 62%, Men-at-Arms 21%, Skirmishers 7% | Gbeto 24%, Men-at-Arms 21% |
+| closed | 15 | Fast Castle 93%, Men-at-Arms 7% | Gbeto 33%, Spearmen 27% |
 | other | 8 | Men-at-Arms 38%, Fast Castle 38%, Spearmen 25% | Men-at-Arms 25%, Gbeto 25% |
 | open | 5 | Skirmishers 40%, Men-at-Arms 40%, Men-at-Arms + Archers 20% | Men-at-Arms 20%, Rams 20% |
 | hybrid | 1 | Fast Castle 100% | Men-at-Arms 100% |
-| Arena | 12 | Fast Castle 92%, Men-at-Arms 8% | Gbeto 33%, Spearmen 17% |
+| Arena | 13 | Fast Castle 92%, Men-at-Arms 8% | Gbeto 31%, Spearmen 23% |
 | MegaRandom | 6 | Fast Castle 50%, Spearmen 33%, Men-at-Arms 17% | Gbeto 33%, Men-at-Arms 17% |
 
 ## Mapuche
@@ -548,14 +550,14 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 23 | Men-at-Arms 43%, Fast Castle 26%, Skirmishers + Men-at-Arms 9% | Men-at-Arms 35%, Scorpions 26% |
+| All maps | 25 | Men-at-Arms 48%, Fast Castle 24%, Skirmishers + Men-at-Arms 8% | Men-at-Arms 32%, Scorpions 24% |
+| open | 10 | Men-at-Arms 60%, Fast Castle 10%, Archers + Scouts 10% | Men-at-Arms 40%, Scorpions 10% |
 | other | 8 | Men-at-Arms 50%, Fast Castle 25%, Skirmishers + Men-at-Arms 13% | Scorpions 25%, Men-at-Arms 25% |
-| open | 8 | Men-at-Arms 50%, Fast Castle 13%, Archers + Scouts 13% | Men-at-Arms 50%, Scorpions 13% |
 | hybrid | 3 | Men-at-Arms + Archers 33%, Fast Castle 33%, Men-at-Arms 33% | Scorpions 67% |
 | closed | 2 | Fast Castle 100% | Men-at-Arms 50%, Scorpions 50% |
 | nomad | 1 | Men-at-Arms 100% | Men-at-Arms 100% |
 | water | 1 | Hulks + Fire ships 100% | Galleys 100% |
-| Arabia | 8 | Men-at-Arms 50%, Fast Castle 13%, Archers + Scouts 13% | Men-at-Arms 50%, Scorpions 13% |
+| Arabia | 10 | Men-at-Arms 60%, Fast Castle 10%, Archers + Scouts 10% | Men-at-Arms 40%, Scorpions 10% |
 | MegaRandom | 5 | Men-at-Arms 60%, Fast Castle 20%, Galleys 20% | Men-at-Arms 20%, Scorpions 20% |
 
 ## Saracens
@@ -663,12 +665,12 @@ Maps not sorted into a type: MegaRandom, Cliffbound
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 59 | Fast Castle 85%, Archers 3%, Spearmen 3% | Janissaries 31%, Gunpowder 27% |
-| closed | 50 | Fast Castle 100% | Janissaries 34%, Gunpowder 32% |
+| All maps | 61 | Fast Castle 85%, Archers 3%, Spearmen 3% | Janissaries 31%, Gunpowder 26% |
+| closed | 52 | Fast Castle 100% | Janissaries 35%, Gunpowder 31% |
 | open | 6 | Archers 33%, Spearmen + Scouts 17%, Scouts + Skirmishers 17% | Archers 33%, Scouts 33% |
 | other | 2 | Archers + Scouts 50%, Spearmen 50% | Cavalry Archers 50%, Scouts 50% |
 | hybrid | 1 | Hulks 100% | Spearmen 100% |
-| Arena | 41 | Fast Castle 100% | Gunpowder 39%, Janissaries 24% |
+| Arena | 43 | Fast Castle 100% | Gunpowder 37%, Janissaries 26% |
 | Fortress | 9 | Fast Castle 100% | Janissaries 78%, Scouts 22% |
 
 ## Varangians
