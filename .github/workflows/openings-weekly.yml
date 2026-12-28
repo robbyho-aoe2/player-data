@@ -32,6 +32,7 @@ jobs:
       - name: Checkout player-data (sparse)
         uses: actions/checkout@v4
         with:
+          ref: main   # a queued run would otherwise start from the commit it was queued at, and its push would clash
           fetch-depth: 1
           filter: blob:none
           sparse-checkout: |
@@ -78,3 +79,12 @@ jobs:
           done
           echo "::error::Failed to push after 4 attempts"
           exit 1
+
+      - name: Keep the collected data if saving failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: openings-data
+          path: data/openings
+          if-no-files-found: ignore
+          retention-days: 14
