@@ -1,32 +1,33 @@
 # Console openings, 1600+ 1v1
 
-613 games, 1219 player records, 2026-01-09 to 2026-12-20. Updated 2026-12-28. "Games" counts player records.
+625 games, 1243 player records, 2026-01-09 to 2026-12-24. Updated 2026-12-28. "Games" counts player records.
 
 ## By map type
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| open | 737 | Archers 29%, Scouts 20%, Skirmishers 8% | Archers 23%, Knights 18% |
-| closed | 337 | Fast Castle 91%, Archers 3%, Men-at-Arms 2% | Unique unit 31%, Siege 18% |
-| other | 89 | Fast Castle 33%, Archers 19%, Scouts 16% | Unique unit 15%, Archers 13% |
+| open | 743 | Archers 29%, Scouts 20%, Skirmishers 8% | Archers 23%, Knights 18% |
+| closed | 349 | Fast Castle 91%, Archers 3%, Men-at-Arms 2% | Unique unit 30%, Siege 17% |
+| other | 93 | Fast Castle 32%, Archers 18%, Scouts 16% | Unique unit 16%, Archers 13% |
 | nomad | 30 | Hulks 40%, Fast Castle 33%, Scouts 10% | Unique unit 33%, Knights 17% |
-| hybrid | 18 | Fast Castle 28%, Archers 17%, Men-at-Arms 17% | Archers 28%, Men-at-Arms 22% |
+| hybrid | 20 | Fast Castle 25%, Archers 20%, Men-at-Arms 15% | Archers 25%, Men-at-Arms 20% |
 | water | 8 | Fast Castle 25%, Galleys 25%, Hulks + Fire ships 25% | Unique unit 38%, Fire ships 25% |
 
 ## By map (10+ records)
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| Arabia | 670 | Archers 30%, Scouts 20%, Skirmishers 9% | Archers 23%, Knights 18% |
-| Arena | 260 | Fast Castle 95%, Men-at-Arms 2%, Scouts 1% | Unique unit 29%, Siege 19% |
+| Arabia | 676 | Archers 30%, Scouts 20%, Skirmishers 9% | Archers 23%, Knights 18% |
+| Arena | 270 | Fast Castle 95%, Men-at-Arms 1%, Scouts 1% | Unique unit 29%, Siege 19% |
 | Hideout | 47 | Fast Castle 64%, Archers 19%, Men-at-Arms 6% | Unique unit 34%, Archers 13% |
 | Arabian Desert | 37 | Scouts 24%, Archers 22%, Spearmen 11% | Knights 24%, Unique unit 16% |
+| MegaRandom | 32 | Fast Castle 22%, Scouts 22%, Archers 22% | Knights 19%, Skirmishers 13% |
 | Nomad | 30 | Hulks 40%, Fast Castle 33%, Scouts 10% | Unique unit 33%, Knights 17% |
-| MegaRandom | 28 | Archers 25%, Fast Castle 21%, Scouts 21% | Knights 21%, Skirmishers 11% |
-| Fortress | 24 | Fast Castle 100% | Unique unit 42%, Longbowmen 13% |
+| Fortress | 26 | Fast Castle 100% | Unique unit 38%, Longbowmen 12% |
 | Glade | 22 | Fast Castle 64%, Archers 14%, Scouts 5% | Unique unit 32%, Archers 18% |
 | Enclosed | 19 | Archers 16%, Scouts 16%, Fast Castle 16% | Skirmishers 21%, Knights 11% |
 | Steppe | 14 | Archers 29%, Scouts 14%, Men-at-Arms + Skirmishers 14% | Skirmishers 29%, Archers 21% |
+| Mediterranean | 10 | Fast Castle 30%, Men-at-Arms 20%, Galleys + Fire ships 10% | Archers 30%, Men-at-Arms 20% |
 | Golden Pit | 10 | Scouts 40%, Fast Castle 40%, Men-at-Arms 20% | Men-at-Arms 20%, Unique unit 20% |
 
 Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden Pit, Loch Ness, Glade, Cliffbound
@@ -35,24 +36,24 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Archers 23%, Men-at-Arms 23%, Skirmishers 14% | Skirmishers 27%, Men-at-Arms 27% |
+| All maps | 23 | Archers 26%, Men-at-Arms 22%, Skirmishers 13% | Skirmishers 26%, Men-at-Arms 26% |
 | open | 16 | Archers 31%, Skirmishers 19%, Men-at-Arms 13% | Archers 25%, Skirmishers 25% |
+| hybrid | 3 | Men-at-Arms 67%, Archers 33% | Men-at-Arms 67% |
 | other | 2 | Skirmishers + Archers 50%, Men-at-Arms 50% | Skirmishers 100% |
 | closed | 2 | Fast Castle 100% | Men-at-Arms 50%, Unique unit 50% |
-| hybrid | 2 | Men-at-Arms 100% | Men-at-Arms 100% |
 | Arabia | 16 | Archers 31%, Skirmishers 19%, Men-at-Arms 13% | Archers 25%, Skirmishers 25% |
 
 ## Aztecs
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Archers 27%, Fast Castle 23%, Archers + Skirmishers 9% | Archers 27%, Scouts 23% |
+| All maps | 23 | Archers 26%, Fast Castle 26%, Archers + Skirmishers 9% | Siege 26%, Archers 26% |
 | open | 14 | Archers 36%, Archers + Skirmishers 14%, Men-at-Arms (drush) 7% | Scouts 36%, Archers 29% |
-| closed | 6 | Fast Castle 83%, Scouts 17% | Siege 83%, Archers 17% |
+| closed | 7 | Fast Castle 86%, Scouts 14% | Siege 86%, Archers 14% |
 | other | 1 | Archers + Men-at-Arms 100% |  |
 | hybrid | 1 | Archers 100% | Archers 100% |
 | Arabia | 13 | Archers 38%, Archers + Skirmishers 15%, Men-at-Arms (drush) 8% | Scouts 38%, Archers 31% |
-| Arena | 6 | Fast Castle 83%, Scouts 17% | Siege 83%, Archers 17% |
+| Arena | 7 | Fast Castle 86%, Scouts 14% | Siege 86%, Archers 14% |
 
 ## Bengalis
 
@@ -105,10 +106,10 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Men-at-Arms 23%, Fast Castle 18%, Scouts 9% | Men-at-Arms 32%, Unique unit 18% |
+| All maps | 24 | Men-at-Arms 29%, Fast Castle 17%, Scouts 8% | Men-at-Arms 29%, Unique unit 17% |
 | open | 13 | Men-at-Arms 31%, Scouts 15%, Archers + Men-at-Arms 15% | Men-at-Arms 31%, Skirmishers 23% |
 | closed | 5 | Fast Castle 80%, Scouts + Men-at-Arms 20% | Unique unit 40%, Men-at-Arms 20% |
-| other | 2 | Spearmen + Men-at-Arms 50%, Men-at-Arms 50% | Men-at-Arms 100% |
+| other | 4 | Men-at-Arms 75%, Spearmen + Men-at-Arms 25% | Men-at-Arms 50%, Skirmishers 25% |
 | hybrid | 1 | Skirmishers + Archers 100% |  |
 | nomad | 1 | Hulks 100% | Spearmen 100% |
 | Arabia | 10 | Scouts 20%, Men-at-Arms + Scouts 20%, Men-at-Arms 20% | Skirmishers 30%, Men-at-Arms 20% |
@@ -117,8 +118,8 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Fast Castle 50%, Men-at-Arms 14%, Scouts + Skirmishers 9% | Knights 41%, Men-at-Arms 18% |
-| closed | 11 | Fast Castle 82%, Men-at-Arms + Archers 9%, Men-at-Arms 9% | Men-at-Arms 36%, Gunpowder 27% |
+| All maps | 23 | Fast Castle 52%, Men-at-Arms 13%, Scouts + Skirmishers 9% | Knights 39%, Men-at-Arms 17% |
+| closed | 12 | Fast Castle 83%, Men-at-Arms + Archers 8%, Men-at-Arms 8% | Men-at-Arms 33%, Gunpowder 33% |
 | open | 10 | Scouts + Skirmishers 20%, Archers 20%, Men-at-Arms 20% | Knights 50%, Archers 20% |
 | other | 1 | Fast Castle 100% | Knights 100% |
 | Arabia | 10 | Scouts + Skirmishers 20%, Archers 20%, Men-at-Arms 20% | Knights 50%, Archers 20% |
@@ -149,12 +150,13 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 21 | Fast Castle 43%, Men-at-Arms 14%, Archers 10% | Men-at-Arms 29%, Siege 24% |
+| All maps | 24 | Fast Castle 46%, Men-at-Arms 13%, Archers 8% | Men-at-Arms 25%, Siege 21% |
+| closed | 11 | Fast Castle 100% | Siege 36%, Spearmen 27% |
 | open | 11 | Archers 18%, Men-at-Arms 18%, Men-at-Arms + Archers 9% | Men-at-Arms 45%, Archers 36% |
-| closed | 9 | Fast Castle 100% | Siege 44%, Unique unit 33% |
 | other | 1 | Men-at-Arms 100% |  |
+| hybrid | 1 | Hulks 100% |  |
+| Arena | 10 | Fast Castle 100% | Siege 40%, Spearmen 30% |
 | Arabia | 10 | Archers 20%, Men-at-Arms 20%, Men-at-Arms + Archers 10% | Men-at-Arms 40%, Archers 40% |
-| Arena | 8 | Fast Castle 100% | Siege 50%, Unique unit 25% |
 
 ## Chinese
 
@@ -172,12 +174,12 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Fast Castle 32%, Scouts 23%, Archers 18% | Knights 45%, Cavalry Archers 14% |
-| open | 10 | Scouts 40%, Archers 30%, Fast Castle 10% | Knights 50%, Skirmishers 20% |
+| All maps | 23 | Fast Castle 30%, Scouts 26%, Archers 17% | Knights 48%, Cavalry Archers 13% |
+| open | 11 | Scouts 45%, Archers 27%, Fast Castle 9% | Knights 55%, Skirmishers 18% |
 | other | 5 | Fast Castle 40%, Scouts 20%, Skirmishers 20% | Knights 20%, Cavalry Archers 20% |
 | closed | 5 | Fast Castle 80%, Archers 20% | Knights 60%, Unique unit 20% |
 | nomad | 2 | Hulks 100% | Knights 50%, Scouts 50% |
-| Arabia | 9 | Scouts 33%, Archers 33%, Fast Castle 11% | Knights 44%, Skirmishers 22% |
+| Arabia | 10 | Scouts 40%, Archers 30%, Fast Castle 10% | Knights 50%, Skirmishers 20% |
 | Arena | 5 | Fast Castle 80%, Archers 20% | Knights 60%, Unique unit 20% |
 
 ## Danes
@@ -207,11 +209,11 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Archers 55%, Fast Castle 36%, Men-at-Arms + Archers 5% | Archers 55%, Unique unit 9% |
+| All maps | 23 | Archers 52%, Fast Castle 39%, Men-at-Arms + Archers 4% | Archers 52%, Unique unit 13% |
 | open | 14 | Archers 86%, Men-at-Arms + Archers 7%, Spearmen 7% | Archers 86%, Skirmishers 7% |
-| closed | 8 | Fast Castle 100% | Unique unit 25%, Siege 25% |
+| closed | 9 | Fast Castle 100% | Unique unit 33%, Siege 22% |
 | Arabia | 14 | Archers 86%, Men-at-Arms + Archers 7%, Spearmen 7% | Archers 86%, Skirmishers 7% |
-| Arena | 7 | Fast Castle 100% | Unique unit 29%, Spearmen 29% |
+| Arena | 8 | Fast Castle 100% | Unique unit 38%, Spearmen 25% |
 
 ## Franks
 
@@ -249,9 +251,9 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 21 | Scouts 33%, Archers 29%, Fast Castle 14% | Scouts 29%, Elephants 24% |
+| All maps | 22 | Scouts 32%, Archers 27%, Fast Castle 18% | Elephants 27%, Scouts 27% |
 | open | 17 | Archers 35%, Scouts 35%, Spearmen 6% | Elephants 29%, Unique unit 18% |
-| closed | 3 | Fast Castle 67%, Scouts 33% | Scouts 100% |
+| closed | 4 | Fast Castle 75%, Scouts 25% | Scouts 75%, Elephants 25% |
 | water | 1 | Fast Castle 100% | Fire ships 100% |
 | Arabia | 16 | Archers 38%, Scouts 31%, Spearmen 6% | Elephants 25%, Unique unit 19% |
 
@@ -281,21 +283,21 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 19 | Scouts 53%, Scouts + Skirmishers 11%, Archers 11% | Scouts 63%, Archers 11% |
+| All maps | 20 | Scouts 50%, Fast Castle 15%, Scouts + Skirmishers 10% | Scouts 60%, Spearmen 10% |
 | open | 17 | Scouts 59%, Scouts + Skirmishers 12%, Spearmen + Archers 12% | Scouts 65%, Spearmen 6% |
+| closed | 2 | Fast Castle 100% | Scouts 50%, Spearmen 50% |
 | other | 1 | Archers 100% | Archers 100% |
-| closed | 1 | Fast Castle 100% | Scouts 100% |
 | Arabia | 16 | Scouts 63%, Scouts + Skirmishers 13%, Archers + Scouts 6% | Scouts 63%, Spearmen 6% |
 
 ## Italians
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Fast Castle 68%, Archers 14%, Scouts + Skirmishers 5% | Unique unit 50%, Archers 27% |
-| closed | 16 | Fast Castle 94%, Archers 6% | Unique unit 63%, Siege 13% |
-| open | 6 | Archers 33%, Scouts + Skirmishers 17%, Skirmishers + Men-at-Arms 17% | Archers 83%, Unique unit 17% |
-| Arena | 12 | Fast Castle 100% | Unique unit 58%, Siege 17% |
-| Arabia | 6 | Archers 33%, Scouts + Skirmishers 17%, Skirmishers + Men-at-Arms 17% | Archers 83%, Unique unit 17% |
+| All maps | 24 | Fast Castle 67%, Archers 17%, Scouts + Skirmishers 4% | Unique unit 46%, Archers 29% |
+| closed | 17 | Fast Castle 94%, Archers 6% | Unique unit 59%, Siege 12% |
+| open | 7 | Archers 43%, Scouts + Skirmishers 14%, Skirmishers + Men-at-Arms 14% | Archers 86%, Unique unit 14% |
+| Arena | 13 | Fast Castle 100% | Unique unit 54%, Siege 15% |
+| Arabia | 7 | Archers 43%, Scouts + Skirmishers 14%, Skirmishers + Men-at-Arms 14% | Archers 86%, Unique unit 14% |
 
 ## Japanese
 
@@ -312,10 +314,10 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Scouts 41%, Fast Castle 23%, Skirmishers 9% | Unique unit 45%, Skirmishers 14% |
+| All maps | 23 | Scouts 43%, Fast Castle 22%, Skirmishers 9% | Unique unit 48%, Skirmishers 13% |
 | open | 17 | Scouts 41%, Fast Castle 12%, Skirmishers 12% | Unique unit 35%, Skirmishers 18% |
 | closed | 3 | Fast Castle 100% | Unique unit 67%, Scouts 33% |
-| other | 1 | Scouts 100% | Unique unit 100% |
+| other | 2 | Scouts 100% | Unique unit 100% |
 | nomad | 1 | Scouts 100% | Unique unit 100% |
 | Arabia | 14 | Scouts 36%, Fast Castle 14%, Skirmishers 14% | Unique unit 43%, Skirmishers 21% |
 
@@ -367,11 +369,11 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 20 | Scouts 55%, Archers 15%, Scouts + Skirmishers 10% | Knights 45%, Cavalry Archers 35% |
-| open | 17 | Scouts 59%, Scouts + Skirmishers 12%, Archers 12% | Knights 47%, Cavalry Archers 29% |
+| All maps | 21 | Scouts 52%, Archers 14%, Scouts + Skirmishers 10% | Knights 48%, Cavalry Archers 33% |
+| open | 18 | Scouts 56%, Scouts + Skirmishers 11%, Archers 11% | Knights 50%, Cavalry Archers 28% |
 | closed | 2 | Archers 50%, Fast Castle 50% | Knights 50%, Cavalry Archers 50% |
 | other | 1 | Scouts 100% | Cavalry Archers 100% |
-| Arabia | 17 | Scouts 59%, Scouts + Skirmishers 12%, Archers 12% | Knights 47%, Cavalry Archers 29% |
+| Arabia | 18 | Scouts 56%, Scouts + Skirmishers 11%, Archers 11% | Knights 50%, Cavalry Archers 28% |
 
 ## Malay
 
@@ -435,9 +437,9 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 20 | Scouts 30%, Archers 25%, Fast Castle 20% | Scouts 35%, Unique unit 30% |
+| All maps | 21 | Scouts 29%, Fast Castle 24%, Archers 24% | Scouts 38%, Unique unit 29% |
 | open | 13 | Scouts 38%, Archers 38%, Spearmen 8% | Scouts 31%, Archers 23% |
-| closed | 5 | Fast Castle 80%, Scouts + Archers 20% | Unique unit 80%, Scouts 20% |
+| closed | 6 | Fast Castle 83%, Scouts + Archers 17% | Unique unit 67%, Scouts 33% |
 | other | 2 | Scouts 50%, Archers + Scouts 50% | Scouts 100% |
 | Arabia | 13 | Scouts 38%, Archers 38%, Spearmen 8% | Scouts 31%, Archers 23% |
 
@@ -445,11 +447,11 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 20 | Scouts 25%, Fast Castle 20%, Archers 10% | Knights 40%, Siege 15% |
-| open | 16 | Scouts 31%, Archers 13%, Skirmishers 13% | Knights 44%, Scouts 19% |
+| All maps | 21 | Scouts 24%, Fast Castle 19%, Archers 10% | Knights 43%, Siege 14% |
+| open | 17 | Scouts 29%, Archers 12%, Skirmishers 12% | Knights 47%, Scouts 18% |
 | closed | 3 | Fast Castle 67%, Men-at-Arms 33% | Skirmishers 33%, Knights 33% |
 | other | 1 | Fast Castle 100% | Siege 100% |
-| Arabia | 16 | Scouts 31%, Archers 13%, Skirmishers 13% | Knights 44%, Scouts 19% |
+| Arabia | 17 | Scouts 29%, Archers 12%, Skirmishers 12% | Knights 47%, Scouts 18% |
 
 ## Poles
 
@@ -468,22 +470,22 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Archers 41%, Fast Castle 36%, Men-at-Arms 9% | Archers 36%, Gunpowder 23% |
+| All maps | 23 | Archers 39%, Fast Castle 39%, Men-at-Arms 9% | Archers 35%, Gunpowder 26% |
 | open | 11 | Archers 73%, Scouts 9%, Archers + Skirmishers 9% | Archers 73%, Skirmishers 9% |
-| closed | 9 | Fast Castle 89%, Men-at-Arms 11% | Gunpowder 44%, Siege 33% |
+| closed | 10 | Fast Castle 90%, Men-at-Arms 10% | Gunpowder 50%, Siege 30% |
 | other | 2 | Archers 50%, Men-at-Arms 50% | Knights 50% |
 | Arabia | 10 | Archers 80%, Archers + Skirmishers 10%, Men-at-Arms + Scouts 10% | Archers 70%, Skirmishers 10% |
-| Arena | 9 | Fast Castle 89%, Men-at-Arms 11% | Gunpowder 44%, Siege 33% |
+| Arena | 10 | Fast Castle 90%, Men-at-Arms 10% | Gunpowder 50%, Siege 30% |
 
 ## Romans
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Men-at-Arms 59%, Men-at-Arms + Skirmishers 14%, Fast Castle 14% | Men-at-Arms 55%, Siege 9% |
-| open | 15 | Men-at-Arms 60%, Men-at-Arms + Skirmishers 20%, Archers + Men-at-Arms 7% | Men-at-Arms 47%, Knights 7% |
+| All maps | 23 | Men-at-Arms 57%, Men-at-Arms + Skirmishers 13%, Fast Castle 13% | Men-at-Arms 57%, Siege 9% |
+| open | 16 | Men-at-Arms 56%, Men-at-Arms + Skirmishers 19%, Archers + Men-at-Arms 6% | Men-at-Arms 50%, Knights 6% |
 | closed | 4 | Men-at-Arms 50%, Fast Castle 50% | Men-at-Arms 75%, Siege 25% |
 | other | 3 | Men-at-Arms 67%, Fast Castle 33% | Men-at-Arms 67%, Siege 33% |
-| Arabia | 14 | Men-at-Arms 64%, Men-at-Arms + Skirmishers 14%, Archers + Men-at-Arms 7% | Men-at-Arms 43%, Knights 7% |
+| Arabia | 15 | Men-at-Arms 60%, Men-at-Arms + Skirmishers 13%, Archers + Men-at-Arms 7% | Men-at-Arms 47%, Knights 7% |
 
 ## Saracens
 
@@ -520,12 +522,12 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 21 | Fast Castle 38%, Unique unit 19%, Scouts 14% | Unique unit 57%, Archers 10% |
+| All maps | 22 | Fast Castle 41%, Unique unit 18%, Scouts 14% | Unique unit 59%, Archers 9% |
 | open | 12 | Scouts 25%, Skirmishers 25%, Unique unit 17% | Unique unit 42%, Knights 17% |
-| closed | 8 | Fast Castle 88%, Unique unit 13% | Unique unit 75%, Archers 13% |
+| closed | 9 | Fast Castle 89%, Unique unit 11% | Unique unit 78%, Archers 11% |
 | other | 1 | Unique unit 100% | Unique unit 100% |
 | Arabia | 11 | Scouts 27%, Skirmishers 27%, Fast Castle 9% | Unique unit 36%, Knights 18% |
-| Arena | 8 | Fast Castle 88%, Unique unit 13% | Unique unit 75%, Archers 13% |
+| Arena | 9 | Fast Castle 89%, Unique unit 11% | Unique unit 78%, Archers 11% |
 
 ## Slavs
 
@@ -543,10 +545,10 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 21 | Fast Castle 52%, Scouts 29%, Skirmishers 5% | Unique unit 33%, Skirmishers 29% |
+| All maps | 22 | Fast Castle 55%, Scouts 27%, Skirmishers 5% | Unique unit 36%, Skirmishers 27% |
 | closed | 10 | Fast Castle 90%, Archers 10% | Skirmishers 40%, Unique unit 30% |
 | open | 10 | Scouts 60%, Fast Castle 10%, Skirmishers 10% | Unique unit 40%, Knights 30% |
-| other | 1 | Fast Castle 100% | Siege 100% |
+| other | 2 | Fast Castle 100% | Siege 50%, Unique unit 50% |
 | Arena | 9 | Fast Castle 89%, Archers 11% | Skirmishers 44%, Unique unit 22% |
 | Arabia | 8 | Scouts 50%, Fast Castle 13%, Skirmishers 13% | Knights 38%, Skirmishers 25% |
 
@@ -554,21 +556,21 @@ Maps not sorted into a type: Mired, MegaRandom, Enclosed, Border Dispute, Golden
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Archers 32%, Scouts 23%, Fast Castle 14% | Knights 23%, Archers 18% |
-| open | 15 | Archers 47%, Scouts 13%, Spearmen + Scouts 7% | Archers 27%, Knights 20% |
+| All maps | 23 | Archers 35%, Scouts 22%, Fast Castle 13% | Archers 22%, Knights 22% |
+| open | 16 | Archers 50%, Scouts 13%, Spearmen + Scouts 6% | Archers 31%, Knights 19% |
 | other | 4 | Scouts 75%, Fast Castle 25% | Scouts 50%, Siege 25% |
 | hybrid | 1 | Fast Castle 100% | Spearmen 100% |
 | closed | 1 | Fast Castle 100% | Knights 100% |
 | water | 1 | Galleys 100% | Galleys 100% |
-| Arabia | 13 | Archers 54%, Scouts 15%, Skirmishers 8% | Archers 31%, Knights 15% |
+| Arabia | 14 | Archers 57%, Scouts 14%, Skirmishers 7% | Archers 36%, Knights 14% |
 
 ## Teutons
 
 | | Games | Opening | After Castle Age |
 |---|---|---|---|
-| All maps | 22 | Fast Castle 41%, Archers 32%, Scouts 9% | Knights 41%, Siege 23% |
+| All maps | 23 | Fast Castle 43%, Archers 30%, Scouts 9% | Knights 43%, Siege 22% |
+| closed | 9 | Fast Castle 100% | Siege 44%, Knights 33% |
 | open | 9 | Archers 56%, Scouts 11%, Scouts + Skirmishers 11% | Knights 67%, Archers 22% |
-| closed | 8 | Fast Castle 100% | Siege 50%, Knights 25% |
 | other | 4 | Archers 50%, Fast Castle 25%, Scouts 25% | Skirmishers 25%, Siege 25% |
 | nomad | 1 | Men-at-Arms 100% | Teutonic Knights 100% |
 | Arabia | 8 | Archers 63%, Scouts 13%, Scouts + Skirmishers 13% | Knights 75%, Spearmen 13% |
