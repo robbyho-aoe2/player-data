@@ -1,0 +1,80 @@
+name: Openings Weekly
+
+# Every Monday: download the last week's recordings of ranked console 1v1s where both players are 1600+, keep what each side
+# did (data/openings/sides-*.json) and rebuild data/openings/summary.json, which "How to play this matchup" on
+# aoe2autoscout.com reads. Recordings expire, so this has to run regularly. See openings_weekly.mjs.
+# The replay reader is taken from the live civ-lookup repo, so fixes to it apply here too.
+on:
+  schedule:
+    - cron: "40 9 * * 1"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back to look"
+        required: false
+        default: "10"
+      max_games:
+        description: "Most games to fetch this run"
+        required: false
+        default: "700"
+
+concurrency:
+  group: openings-weekly
+  cancel-in-progress: false
+
+jobs:
+  openings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout player-data (sparse)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            openings_weekly.mjs
+            data/openings/
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Get the replay reader
+        run: |
+          mkdir -p "$RUNNER_TEMP/reader"
+          for f in replay-order.js replay-names.json; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/robbyho-aoe2/civ-lookup/main/$f" -o "$RUNNER_TEMP/reader/$f"
+          done
+
+      - name: Collect and summarise
+        env:
+          READER_DIR: ${{ runner.temp }}/reader
+          DAYS: ${{ github.event.inputs.days || '10' }}
+          MAX_GAMES: ${{ github.event.inputs.max_games || '700' }}
+        run: node openings_weekly.mjs
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/openings
+          if git diff --staged --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -q -m "chore: openings, $(date -u '+%Y-%m-%d')"
+          for attempt in 1 2 3 4; do
+            if git pull -q --rebase && git push -q; then
+              echo "Pushed on attempt $attempt"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((10 * attempt))
+          done
+          echo "::error::Failed to push after 4 attempts"
+          exit 1
