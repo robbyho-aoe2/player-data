@@ -5,10 +5,29 @@
   "ladders": {
     "1v1 Console": {
       "meta": {
-        "totalGames": 9,
-        "pulledDate": "2026-12-29"
+        "totalGames": 10,
+        "pulledDate": "2026-12-29",
+        "latestRating": 860,
+        "peakRating": 860
       },
       "matches": [
+        {
+          "matchId": 531083938,
+          "civ": "Romans",
+          "map": "Arena",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-29",
+          "startedAt": "2026-12-29T06:38:28.000Z",
+          "dur": 1786,
+          "opponents": [
+            {
+              "profileId": 26358416,
+              "name": "deadviper113"
+            }
+          ],
+          "teammates": []
+        },
         {
           "matchId": 531073188,
           "civ": "Huns",
@@ -213,5 +232,8 @@
       "matches": []
     }
   },
-  "platform": "PSN"
+  "platform": "PSN",
+  "country": "us",
+  "countryIcon": "\ud83c\uddfa\ud83c\uddf8",
+  "countryName": "United States of America"
 }
