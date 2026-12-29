@@ -6,7 +6,7 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 4,
-        "pulledDate": "2026-12-28"
+        "pulledDate": "2026-12-29"
       },
       "matches": [
         {
@@ -81,12 +81,38 @@
     },
     "Team Console": {
       "meta": {
-        "totalGames": 96,
-        "pulledDate": "2026-12-28",
-        "latestRating": 1115,
+        "totalGames": 97,
+        "pulledDate": "2026-12-29",
+        "latestRating": 1092,
         "peakRating": 1151
       },
       "matches": [
+        {
+          "matchId": 531007402,
+          "civ": "Portuguese",
+          "map": "Black Forest",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-28",
+          "startedAt": "2026-12-28T22:45:14.000Z",
+          "dur": 1236,
+          "opponents": [
+            {
+              "profileId": 12567637,
+              "name": "X420XvandalismX"
+            },
+            {
+              "profileId": 13777860,
+              "name": "OnT ToMoKi"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 13090818,
+              "name": "Matthiiias4183"
+            }
+          ]
+        },
         {
           "matchId": 530979936,
           "civ": "Italians",
@@ -2740,18 +2766,71 @@
     "1v1 PC": {
       "meta": {
         "totalGames": 0,
-        "pulledDate": "2026-12-28"
+        "pulledDate": "2026-12-29"
       },
       "matches": []
     },
     "Team PC": {
       "meta": {
-        "totalGames": 0,
-        "pulledDate": "2026-12-28",
-        "latestRating": 680,
+        "totalGames": 2,
+        "pulledDate": "2026-12-29",
+        "latestRating": 686,
         "peakRating": 748
       },
-      "matches": []
+      "matches": [
+        {
+          "matchId": 531036250,
+          "civ": "Portuguese",
+          "map": "Arena",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-29",
+          "startedAt": "2026-12-29T01:20:21.000Z",
+          "dur": 1737,
+          "opponents": [
+            {
+              "profileId": 12235284,
+              "name": "MauritooCABJ"
+            },
+            {
+              "profileId": 12249922,
+              "name": "xwafle69"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 13030884,
+              "name": "KAIBIL BALAM436"
+            }
+          ]
+        },
+        {
+          "matchId": 531026574,
+          "civ": "Teutons",
+          "map": "Black Forest",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-29",
+          "startedAt": "2026-12-29T00:25:50.000Z",
+          "dur": 2356,
+          "opponents": [
+            {
+              "profileId": 15422895,
+              "name": "fadiobeid44"
+            },
+            {
+              "profileId": 13122459,
+              "name": "O2glocks32shots"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 13030884,
+              "name": "KAIBIL BALAM436"
+            }
+          ]
+        }
+      ]
     }
   },
   "country": "mx",
