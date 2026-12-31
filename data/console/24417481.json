@@ -47,10 +47,64 @@
     },
     "Team Console": {
       "meta": {
-        "totalGames": 8,
-        "pulledDate": "2026-12-31"
+        "totalGames": 10,
+        "pulledDate": "2026-12-31",
+        "latestRating": 878,
+        "peakRating": 878
       },
       "matches": [
+        {
+          "matchId": 531553766,
+          "civ": "Huns",
+          "map": "MegaRandom",
+          "won": false,
+          "patch": 1824,
+          "date": "2026-12-31",
+          "startedAt": "2026-12-31T04:01:13.000Z",
+          "dur": 1834,
+          "opponents": [
+            {
+              "profileId": 23173038,
+              "name": "culiacan99"
+            },
+            {
+              "profileId": 23692856,
+              "name": "villamar5"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 22795983,
+              "name": "Pablocoamix"
+            }
+          ]
+        },
+        {
+          "matchId": 531546322,
+          "civ": "Bohemians",
+          "map": "MegaRandom",
+          "won": null,
+          "patch": 1824,
+          "date": "2026-12-31",
+          "startedAt": "2026-12-31T03:17:36.000Z",
+          "dur": null,
+          "opponents": [
+            {
+              "profileId": 23173038,
+              "name": "culiacan99"
+            },
+            {
+              "profileId": 23692856,
+              "name": "villamar5"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 22875438,
+              "name": "akavector123"
+            }
+          ]
+        },
         {
           "matchId": 531538685,
           "civ": "Burgundians",
@@ -276,5 +330,8 @@
       "matches": []
     }
   },
-  "platform": "PSN"
+  "platform": "PSN",
+  "country": "ie",
+  "countryIcon": "\ud83c\uddee\ud83c\uddea",
+  "countryName": "Ireland"
 }
