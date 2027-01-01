@@ -6,7 +6,7 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 46,
-        "pulledDate": "2026-12-30",
+        "pulledDate": "2027-01-01",
         "latestRating": 923,
         "peakRating": 944
       },
@@ -752,7 +752,7 @@
     "Team Console": {
       "meta": {
         "totalGames": 778,
-        "pulledDate": "2026-12-30",
+        "pulledDate": "2027-01-01",
         "latestRating": 1015,
         "peakRating": 1135
       },
@@ -24677,12 +24677,29 @@
     },
     "1v1 PC": {
       "meta": {
-        "totalGames": 368,
-        "pulledDate": "2026-12-30",
-        "latestRating": 482,
+        "totalGames": 369,
+        "pulledDate": "2027-01-01",
+        "latestRating": 499,
         "peakRating": 750
       },
       "matches": [
+        {
+          "matchId": 531608264,
+          "civ": "Franks",
+          "map": "Arena",
+          "won": true,
+          "patch": 1824,
+          "date": "2026-12-31",
+          "startedAt": "2026-12-31T12:00:55.000Z",
+          "dur": 2480,
+          "opponents": [
+            {
+              "profileId": 23165114,
+              "name": "csanmiguel90"
+            }
+          ],
+          "teammates": []
+        },
         {
           "matchId": 531447544,
           "civ": "Sicilians",
@@ -30639,12 +30656,64 @@
     },
     "Team PC": {
       "meta": {
-        "totalGames": 528,
-        "pulledDate": "2026-12-30",
-        "latestRating": 672,
+        "totalGames": 530,
+        "pulledDate": "2027-01-01",
+        "latestRating": 674,
         "peakRating": 798
       },
       "matches": [
+        {
+          "matchId": 531762303,
+          "civ": "Slavs",
+          "map": "Arena",
+          "won": false,
+          "patch": 1824,
+          "date": "2027-01-01",
+          "startedAt": "2027-01-01T03:14:29.000Z",
+          "dur": 2655,
+          "opponents": [
+            {
+              "profileId": 25381569,
+              "name": "3290680641"
+            },
+            {
+              "profileId": 22582788,
+              "name": "dc7272fe"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 12471867,
+              "name": "MrTurner69"
+            }
+          ]
+        },
+        {
+          "matchId": 531759610,
+          "civ": "Sicilians",
+          "map": "MegaRandom",
+          "won": true,
+          "patch": 1824,
+          "date": "2027-01-01",
+          "startedAt": "2027-01-01T02:49:14.000Z",
+          "dur": 1268,
+          "opponents": [
+            {
+              "profileId": 24432584,
+              "name": "valecwan"
+            },
+            {
+              "profileId": 13236716,
+              "name": "johnnyt27"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 12471867,
+              "name": "MrTurner69"
+            }
+          ]
+        },
         {
           "matchId": 530547736,
           "civ": "Celts",
