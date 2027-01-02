@@ -6,7 +6,7 @@
     "1v1 Console": {
       "meta": {
         "totalGames": 7,
-        "pulledDate": "2026-12-31"
+        "pulledDate": "2027-01-02"
       },
       "matches": [
         {
@@ -133,7 +133,7 @@
     "Team Console": {
       "meta": {
         "totalGames": 2,
-        "pulledDate": "2026-12-31"
+        "pulledDate": "2027-01-02"
       },
       "matches": [
         {
@@ -193,16 +193,122 @@
     "1v1 PC": {
       "meta": {
         "totalGames": 0,
-        "pulledDate": "2026-12-31"
+        "pulledDate": "2027-01-02"
       },
       "matches": []
     },
     "Team PC": {
       "meta": {
-        "totalGames": 4,
-        "pulledDate": "2026-12-31"
+        "totalGames": 8,
+        "pulledDate": "2027-01-02",
+        "latestRating": 748,
+        "peakRating": 748
       },
       "matches": [
+        {
+          "matchId": 531925892,
+          "civ": "Khmer",
+          "map": "Black Forest",
+          "won": false,
+          "patch": 1824,
+          "date": "2027-01-01",
+          "startedAt": "2027-01-01T20:00:44.000Z",
+          "dur": 1813,
+          "opponents": [
+            {
+              "profileId": 18989548,
+              "name": "EmirBagtas"
+            },
+            {
+              "profileId": 23349886,
+              "name": "burakack"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 26440048,
+              "name": "Awmrph"
+            }
+          ]
+        },
+        {
+          "matchId": 531906380,
+          "civ": "Khmer",
+          "map": "Arabia",
+          "won": false,
+          "patch": 1824,
+          "date": "2027-01-01",
+          "startedAt": "2027-01-01T18:46:41.000Z",
+          "dur": 1076,
+          "opponents": [
+            {
+              "profileId": 1541113,
+              "name": "LiL Dogga"
+            },
+            {
+              "profileId": 21821122,
+              "name": "ImperialEconomy"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 26440048,
+              "name": "Awmrph"
+            }
+          ]
+        },
+        {
+          "matchId": 531881148,
+          "civ": "Khmer",
+          "map": "Four Lakes",
+          "won": true,
+          "patch": 1824,
+          "date": "2027-01-01",
+          "startedAt": "2027-01-01T16:59:39.000Z",
+          "dur": 1039,
+          "opponents": [
+            {
+              "profileId": 13449578,
+              "name": "Metro3248"
+            },
+            {
+              "profileId": 22966243,
+              "name": "Nova_Kovic"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 26440048,
+              "name": "Awmrph"
+            }
+          ]
+        },
+        {
+          "matchId": 531872747,
+          "civ": "Khmer",
+          "map": "Four Lakes",
+          "won": true,
+          "patch": 1824,
+          "date": "2027-01-01",
+          "startedAt": "2027-01-01T16:22:29.000Z",
+          "dur": 1447,
+          "opponents": [
+            {
+              "profileId": 20014215,
+              "name": "deadmauch"
+            },
+            {
+              "profileId": 22835935,
+              "name": "NeilMcR"
+            }
+          ],
+          "teammates": [
+            {
+              "profileId": 26440048,
+              "name": "Awmrph"
+            }
+          ]
+        },
         {
           "matchId": 531442305,
           "civ": "Khmer",
@@ -310,5 +416,8 @@
       ]
     }
   },
-  "platform": "Xbox"
+  "platform": "Xbox",
+  "country": "ca",
+  "countryIcon": "\ud83c\udde8\ud83c\udde6",
+  "countryName": "Canada"
 }
